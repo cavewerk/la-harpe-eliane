@@ -18,3 +18,12 @@ docs/submissions/
 # Obsidian (docs/ is the vault): share settings, not window state or plugin code
 docs/.obsidian/workspace*.json
 docs/.obsidian/plugins/
+
+# KiCad local state, autosaves and backups
+.history/
+*-backups/
+_restore_backup_*/
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache

@@ -22,6 +22,9 @@ them.
   at
   [cavewerk.github.io/la-harpe-eliane](https://cavewerk.github.io/la-harpe-eliane/)
   (source in [tools/harmonic-coupling-map/](tools/harmonic-coupling-map/)).
+- **Circuit boards:** KiCad projects for the 4-channel TMi-3 board (as printed
+  in June 2026 and as revised since) and the magnet board, in
+  [kicad/](kicad/README.md).
 
 ## Running it
 
@@ -46,7 +49,8 @@ The project's commits run back to December 2025 through its earlier
 repository, *schizophonic_remediation*, which also held the KiCAD boards,
 microcontroller scripts, TouchOSC layouts and an Obsidian research vault.
 The Obsidian vault now lives in [docs/](docs/README.md#obsidian) (journal,
-notes, tags). The other folders are no longer in the current tree but remain
+notes, tags) and the KiCAD boards in [kicad/](kicad/README.md). The other
+folders are no longer in the current tree but remain
 in the history, reachable through the second parent of the commit "Join
 schizophonic_remediation history".
 
