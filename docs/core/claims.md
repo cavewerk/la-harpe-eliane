@@ -69,3 +69,14 @@ listening, and is where the debt to Radigue is most direct: her music unfolds
 so slowly that attention moves from events to the inner life of timbre.
 *Status:* stated · *Evidence:* Open (Radigue literature; note "Deep Listening"
 is Pauline Oliveros's term — cite or avoid capitalising) · *Since:* 2026-10-05
+
+### C10
+**The room is part of the instrument.** What an audience most needs to hear is
+that the sound comes from the strings. That is solved through the space, not
+by displaying the mechanism: string modules and resonators are spread through
+the room so that, as with a church organ, the building itself seems to sound.
+Comfort, lighting and how long listeners stay with a slow drone are design
+questions on a par with string gauge or magnet placement. Explanation of how
+it works lives in documentation (explainer videos), so performance can be
+about listening.
+*Status:* stated · *Evidence:* Open — resonators not built yet · *Since:* 2026-11-04 (DART 620 prototype reflection)

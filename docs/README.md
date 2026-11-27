@@ -14,6 +14,7 @@ never the source themselves.
 |---|---|---|
 | [core/](core/) | Canonical statements: identity, concept, instrument, tuning, theory, method, history, glossary, claims | Partly filled — gaps marked **Open** |
 | [thesis/](thesis/) | Proto-thesis: working drafts in [thesis/drafts/](thesis/drafts/); source texts are moving to Zotero (`thesis/sources/` is local only, not published) | Awaiting sources |
+| `class/` | Coursework, one folder per course (DART 620…), assignments drafted with the submission method. Local only, not published | Ongoing |
 | `submissions/` | One folder per submission + the shaping method (`submissions/_method.md`). Local only, not published | Method ready |
 | [adr/](adr/) | Technical decision records for the Max patch | Existing |
 | [journal/](journal/) | Dated working journal, `YYYYMMDD_journal.md` (from the Obsidian vault, Dec 2025 on) | Ongoing |

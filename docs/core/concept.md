@@ -29,6 +29,18 @@ Currently: **a modular array of eight strings in two four-string modules** of
 about the same size. Describe it as one instrument — a modular array that can
 be distributed throughout a space — not as "two instruments". (2026-10-04)
 
+## The room as part of the instrument
+
+Critique of the prototype (DART 620, 2026-10-22) asked for the magnets and
+the mechanism to be made more visible. The author's answer: what must come
+across is that **the sound comes from the strings**, and that is a matter of
+space, not display. Several resonators spread through the room let the
+strings become part of the space, like a church organ whose building seems to
+sound. Atmosphere — comfort, lighting, how long people stay with a slowly
+changing drone — is designed too. *How it works* is answered in documentation
+(an updated explainer video on the electromagnetic drive and additive
+synthesis), not in the performance. ([C10](claims.md#c10))
+
 ## Not automation
 
 The instrument is computational, but its aim is not automation. It depends on

@@ -17,7 +17,10 @@ and FRQSC master's awards.
 | *Open* | Performances in research-meeting contexts |
 | 2026-10-01 | Name **la harpe Éliane** fixed; source-of-truth docs created |
 | 2026-10-05 | **Submitted** Hexagram-UQAM residency application (Agora, Jan–Jun 2027) — see `docs/submissions/2026-10-hexagram-residency/` (local only) |
-| 2026-11 (mid) | **Public debut** — live-streamed performance for Parking, Québec City |
+| 2026-10-22 | DART 620 prototype presentation and critique — see `docs/class/dart-620/` (local only). Reflection submitted 2026-11-04. |
+| 2026-11 (mid) | Live-streamed performance for Parking, Québec City (not counted as the debut) |
+| 2026-11-19 | DART 620 Project Outcomes presentation; artist statement due 2026-11-26 |
+| 2026-12-11 | **Live debut** — first in-person performance, solo show at Rocket Science Room (planned) |
 
 > **Open —** fill in early history, performances, presentations, residencies,
 > and when/why the name was chosen. Technical history is in
