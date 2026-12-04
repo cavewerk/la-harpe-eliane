@@ -14,23 +14,6 @@
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
 				"box" : 				{
-					"angle" : 270.0,
-					"bgcolor" : [ 0.796078431372549, 0.749019607843137, 0.686274509803922, 1 ],
-					"id" : "obj-tun-panel",
-					"maxclass" : "panel",
-					"mode" : 0,
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 3400.0, 1190.0, 38.0, 40.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 1600.0, 454.0, 300.0, 419.0 ],
-					"proportion" : 0.5,
-					"varname" : "panel-tunings"
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"id" : "obj-41",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
@@ -85,7 +68,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 704.761915683746338, 2309.523845314979553, 32.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 825.373104810714722, 926.865638494491577, 32.0, 22.0 ],
+					"presentation_rect" : [ 305.063287138938904, 964.556949377059937, 32.0, 22.0 ],
 					"text" : "start"
 				}
 
@@ -99,7 +82,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 792.063504338264465, 2274.603209853172302, 31.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 825.373104810714722, 895.522356033325195, 31.0, 22.0 ],
+					"presentation_rect" : [ 305.063287138938904, 934.177202939987183, 31.0, 22.0 ],
 					"text" : "stop"
 				}
 
@@ -380,7 +363,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 815.36356258392334, 2208.000065803527832, 140.0, 48.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 871.428563117980957, 895.522356033325195, 140.0, 48.0 ],
+					"presentation_rect" : [ 351.898729562759399, 934.177202939987183, 140.0, 48.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_longname" : "Mic Out",
@@ -431,7 +414,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 2222.0, 106.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 9.374999642372131, 462.499982357025146, 106.0, 38.0 ],
+					"presentation_rect" : [ 8.860759377479553, 454.430373787879944, 106.0, 38.0 ],
 					"text" : "delta",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "delta_label[1]"
@@ -459,7 +442,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 1662.0, 106.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 808.196698188781738, 463.934412956237793, 106.0, 38.0 ],
+					"presentation_rect" : [ 793.670875668525696, 455.696196556091309, 106.0, 38.0 ],
 					"text" : "beta",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "beta_label[1]"
@@ -501,7 +484,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 1102.0, 75.0, 68.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.360621452331543, 29.508195877075195, 131.0, 38.0 ],
+					"presentation_rect" : [ 1177.215174436569214, 21.518987059593201, 131.0, 38.0 ],
 					"text" : "soprano",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "obj-135"
@@ -529,7 +512,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 822.0, 102.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 811.475386619567871, 29.508195877075195, 102.0, 38.0 ],
+					"presentation_rect" : [ 797.46834397315979, 21.518987059593201, 102.0, 38.0 ],
 					"text" : "alto",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "obj-134"
@@ -557,7 +540,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 542.0, 107.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 412.068987131118774, 29.310346364974976, 107.0, 38.0 ],
+					"presentation_rect" : [ 403.797463059425354, 20.253164291381836, 107.0, 38.0 ],
 					"text" : "tenor",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "obj-133"
@@ -585,7 +568,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 262.0, 106.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 8.620690107345581, 31.034484386444092, 106.0, 38.0 ],
+					"presentation_rect" : [ 10.126582145690918, 22.784809827804565, 106.0, 38.0 ],
 					"text" : "bass",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "obj-132"
@@ -601,7 +584,7 @@
 					"outlettype" : [ "int", "int", "int" ],
 					"patching_rect" : [ 1803.030143976211548, 603.272671937942505, 66.233765602111816, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 443.283566236495972, 937.662328720092773, 62.0, 22.0 ],
+					"presentation_rect" : [ -2.531645536422729, 968.354417681694031, 62.0, 22.0 ],
 					"text" : "ctlin None",
 					"varname" : "obj-127"
 				}
@@ -628,7 +611,7 @@
 					"outlettype" : [ "int", "int", "int" ],
 					"patching_rect" : [ 1503.030170440673828, 603.272671937942505, 62.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 513.432817459106445, 937.662328720092773, 62.0, 22.0 ],
+					"presentation_rect" : [ 68.354429483413696, 968.354417681694031, 62.0, 22.0 ],
 					"text" : "ctlin None",
 					"varname" : "obj-120"
 				}
@@ -659,7 +642,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 540.0, 18.68131959438324, 141.0, 48.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 255.0, 898.0, 143.0, 48.0 ],
+					"presentation_rect" : [ 351.898729562759399, 975.949354290962219, 143.0, 48.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_initial" : [ -70 ],
@@ -11811,7 +11794,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 792.063504338264465, 153.601956605911255, 100.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 146.0, 898.0, 100.0, 20.0 ],
+					"presentation_rect" : [ 89.873416543006897, 869.620241761207581, 61.956520557403564, 20.0 ],
 					"varname" : "obj-35"
 				}
 
@@ -11838,7 +11821,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 912.0, 53.601955056190491, 143.0, 55.0 ],
+					"patching_rect" : [ 912.0, 53.601955056190491, 144.0, 55.0 ],
 					"text" : "\"On\" blacks out the Push, \"Off\" resets.\n(Lightshow must be off for this to work.)",
 					"varname" : "obj-33"
 				}
@@ -11899,7 +11882,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 663.414633750915527, 58.363859891891479, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 15.0, 898.0, 21.0, 21.0 ],
+					"presentation_rect" : [ -3.797468304634094, 869.620241761207581, 21.0, 21.0 ],
 					"varname" : "obj-29"
 				}
 
@@ -11916,7 +11899,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 690.476201176643372, 153.601956605911255, 100.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 42.0, 898.0, 100.0, 20.0 ],
+					"presentation_rect" : [ 20.253164291381836, 869.620241761207581, 65.217390060424805, 20.0 ],
 					"varname" : "obj-28"
 				}
 
@@ -11954,7 +11937,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 490.0, 109.836062431335449, 46.721310138702393 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 399.99997091293335, 309.589018583297729, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 391.139235377311707, 301.26581883430481, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_tenor",
 					"viewvisibility" : 1
 				}
@@ -11974,12 +11957,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 298.0, 104.098357677459717, 186.065568447113037 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 399.999961853027344, 347.499966859817505, 385.129073202610016, 89.999991416931152 ],
+					"presentation_rect" : [ 391.139235377311707, 339.240501880645752, 385.129073202610016, 89.999991416931152 ],
 					"varname" : "helper_tenor",
 					"viewvisibility" : 1
 				}
@@ -12004,7 +11987,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 298.0, 401.098920702934265, 264.247198224067688 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 399.99997091293335, 69.863008618354797, 379.452027201652527, 254.794502019882202 ],
+					"presentation_rect" : [ 391.139235377311707, 60.759492874145508, 379.452027201652527, 254.794502019882202 ],
 					"varname" : "mod_tenor",
 					"viewvisibility" : 1
 				}
@@ -12029,7 +12012,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 770.0, 109.836062431335449, 46.721310138702393 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.369804739952087, 308.219155669212341, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 787.341761827468872, 299.999996066093445, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_alto",
 					"viewvisibility" : 1
 				}
@@ -12049,12 +12032,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 578.0, 101.639341354370117, 180.327863693237305 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.249923586845398, 347.499966859817505, 385.129073202610016, 96.249990820884705 ],
+					"presentation_rect" : [ 787.341761827468872, 339.240501880645752, 385.129073202610016, 96.249990820884705 ],
 					"varname" : "helper_alto",
 					"viewvisibility" : 1
 				}
@@ -12079,7 +12062,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 578.0, 401.098920702934265, 264.247198224067688 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.369804739952087, 69.863008618354797, 379.452027201652527, 254.794502019882202 ],
+					"presentation_rect" : [ 787.341761827468872, 60.759492874145508, 379.452027201652527, 254.794502019882202 ],
 					"varname" : "mod_alto",
 					"viewvisibility" : 1
 				}
@@ -12104,7 +12087,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 1050.0, 109.836062431335449, 46.721310138702393 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1199.999912738800049, 308.219155669212341, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 1178.480997204780579, 299.999996066093445, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_soprano",
 					"viewvisibility" : 1
 				}
@@ -12129,7 +12112,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 210.0, 109.836062431335449, 46.721310138702393 ],
 					"presentation" : 1,
-					"presentation_rect" : [ -1.369862914085388, 310.958881497383118, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 0.0, 302.531641602516174, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_bass",
 					"viewvisibility" : 1
 				}
@@ -12149,12 +12132,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 858.0, 103.278685569763184, 181.967207908630371 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1199.999885559082031, 347.499966859817505, 385.129073202610016, 96.249990820884705 ],
+					"presentation_rect" : [ 1178.480997204780579, 339.240501880645752, 385.129073202610016, 96.249990820884705 ],
 					"varname" : "helper_soprano",
 					"viewvisibility" : 1
 				}
@@ -12179,7 +12162,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 858.0, 401.098920702934265, 264.247198224067688 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1199.999912738800049, 69.863008618354797, 379.452027201652527, 254.794502019882202 ],
+					"presentation_rect" : [ 1178.480997204780579, 60.759492874145508, 379.452027201652527, 254.794502019882202 ],
 					"varname" : "mod_soprano",
 					"viewvisibility" : 1
 				}
@@ -12199,12 +12182,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 414.639344215393066, 18.0, 106.557374000549316, 186.065568447113037 ],
 					"presentation" : 1,
-					"presentation_rect" : [ -1.24999988079071, 347.499966859817505, 385.129073202610016, 88.749991536140442 ],
+					"presentation_rect" : [ 0.0, 339.240501880645752, 385.129073202610016, 88.749991536140442 ],
 					"varname" : "helper_bass",
 					"viewvisibility" : 1
 				}
@@ -12229,7 +12212,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 18.0, 401.333345293998718, 247.333340704441071 ],
 					"presentation" : 1,
-					"presentation_rect" : [ -1.369862914085388, 69.863008618354797, 379.452027201652527, 254.794502019882202 ],
+					"presentation_rect" : [ 0.0, 60.759492874145508, 379.452027201652527, 254.794502019882202 ],
 					"varname" : "mod_bass",
 					"viewvisibility" : 1
 				}
@@ -12246,7 +12229,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1695.588202953338623, 29.411764144897461, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ -7.258064568042755, 21.774193704128265, 393.548389911651611, 418.548390090465546 ],
+					"presentation_rect" : [ -6.329113841056824, 12.658227682113647, 379.493666172027588, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-bass"
 				}
@@ -12263,7 +12246,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1744.117613792419434, 29.411764144897461, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 392.741938292980194, 23.3870969414711, 395.161293148994446, 418.548390090465546 ],
+					"presentation_rect" : [ 383.544298768043518, 15.189873218536377, 382.278475999832153, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-tenor"
 				}
@@ -12280,7 +12263,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1841.0, 29.0, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1193.442588806152344, 22.95081901550293, 391.12903505563736, 418.548390090465546 ],
+					"presentation_rect" : [ 1172.151883363723755, 13.924050450325012, 384.810121536254883, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-alto"
 				}
@@ -12297,7 +12280,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1793.0, 29.0, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 793.442600250244141, 22.95081901550293, 388.709680199623108, 418.548390090465546 ],
+					"presentation_rect" : [ 779.746825218200684, 13.924050450325012, 383.544298768043518, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-soprano"
 				}
@@ -12377,7 +12360,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 1187.804906368255615, 158.5365891456604, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 15.0, 945.0, 20.800000309944153, 20.800000309944153 ],
+					"presentation_rect" : [ 56.962024569511414, 896.20251989364624, 20.800000309944153, 20.800000309944153 ],
 					"varname" : "obj-1"
 				}
 
@@ -12391,7 +12374,8 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1221.951248645782471, 158.5365891456604, 112.195124626159668, 15.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 15.0, 928.0, 100.757566869258881, 15.0 ],
+					"presentation_linecount" : 2,
+					"presentation_rect" : [ -3.797468304634094, 896.20251989364624, 60.0, 24.0 ],
 					"text" : "Sustain Invert Polarity (1)",
 					"varname" : "obj-0"
 				}
@@ -12408,7 +12392,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 1421.211995840072632, 599.999947071075439, 54.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 513.432817459106445, 910.447728633880615, 54.0, 22.0 ],
+					"presentation_rect" : [ 68.354429483413696, 941.772139549255371, 54.0, 22.0 ],
 					"varname" : "fadertarget_bass_menu"
 				}
 
@@ -12500,7 +12484,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 1721.211969375610352, 599.999947071075439, 54.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 443.283566236495972, 910.447728633880615, 54.0, 22.0 ],
+					"presentation_rect" : [ -2.531645536422729, 941.772139549255371, 54.0, 22.0 ],
 					"varname" : "fadertarget_tenor_menu"
 				}
 
@@ -12680,7 +12664,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 1463.414669036865234, 158.5365891456604, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 125.0, 945.0, 20.852364778518677, 20.852364778518677 ],
+					"presentation_rect" : [ 145.569618344306946, 897.468342661857605, 20.852364778518677, 20.852364778518677 ],
 					"varname" : "encmode_invert"
 				}
 
@@ -12694,7 +12678,8 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1497.56101131439209, 158.5365891456604, 115.0, 15.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 125.0, 928.0, 115.0, 15.0 ],
+					"presentation_linecount" : 2,
+					"presentation_rect" : [ 89.873416543006897, 896.20251989364624, 52.173912048339844, 24.0 ],
 					"text" : "Amp Invert Polarity (2)",
 					"varname" : "encmode_invert_label"
 				}
@@ -13005,7 +12990,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 1138.0, 401.300000000000011, 247.300000000000011 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.630049824714661, 501.369826555252075, 383.561615943908691, 254.794502019882202 ],
+					"presentation_rect" : [ 1177.215174436569214, 492.405056834220886, 383.561615943908691, 254.794502019882202 ],
 					"varname" : "mod_alpha",
 					"viewvisibility" : 1
 				}
@@ -13030,7 +13015,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 1330.0, 109.799999999999997, 46.700000000000003 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.630049824714661, 741.095836520195007, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 1177.215174436569214, 732.911382794380188, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_alpha",
 					"viewvisibility" : 1
 				}
@@ -13050,12 +13035,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 1138.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.749885678291321, 778.74992573261261, 385.129073202610016, 94.999990940093994 ],
+					"presentation_rect" : [ 1177.215174436569214, 769.620243072509766, 385.129073202610016, 94.999990940093994 ],
 					"varname" : "helper_alpha",
 					"viewvisibility" : 1
 				}
@@ -13082,7 +13067,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 1382.0, 108.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1203.278654098510742, 463.934412956237793, 108.0, 38.0 ],
+					"presentation_rect" : [ 1182.278465509414673, 455.696196556091309, 108.0, 38.0 ],
 					"text" : "alpha",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "alpha_label"
@@ -13121,7 +13106,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 1418.0, 401.300000000000011, 247.300000000000011 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.369804739952087, 499.999963641166687, 383.561615943908691, 254.794502019882202 ],
+					"presentation_rect" : [ 787.341761827468872, 491.139234066009521, 383.561615943908691, 254.794502019882202 ],
 					"varname" : "mod_beta",
 					"viewvisibility" : 1
 				}
@@ -13146,7 +13131,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 1610.0, 109.799999999999997, 46.700000000000003 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.369804739952087, 739.725973606109619, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 787.341761827468872, 731.645560026168823, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_beta",
 					"viewvisibility" : 1
 				}
@@ -13166,12 +13151,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 1418.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 801.249923586845398, 779.99992561340332, 385.129073202610016, 92.499991178512573 ],
+					"presentation_rect" : [ 787.341761827468872, 770.88606584072113, 385.129073202610016, 92.499991178512573 ],
 					"varname" : "helper_beta",
 					"viewvisibility" : 1
 				}
@@ -13196,7 +13181,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 1698.0, 401.300000000000011, 247.300000000000011 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1.369862914085388, 498.630100727081299, 383.561615943908691, 254.794502019882202 ],
+					"presentation_rect" : [ 1.265822768211365, 489.873411297798157, 383.561615943908691, 254.794502019882202 ],
 					"varname" : "mod_gamma",
 					"viewvisibility" : 1
 				}
@@ -13221,7 +13206,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 1890.0, 109.799999999999997, 46.700000000000003 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 2.739725828170776, 738.356110692024231, 379.452027201652527, 41.753478050231934 ],
+					"presentation_rect" : [ 2.531645536422729, 730.379737257957458, 379.452027201652527, 41.753478050231934 ],
 					"varname" : "lyra_gamma",
 					"viewvisibility" : 1
 				}
@@ -13241,12 +13226,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 1698.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 2.499999761581421, 779.99992561340332, 385.129073202610016, 89.999991416931152 ],
+					"presentation_rect" : [ 2.531645536422729, 770.88606584072113, 385.129073202610016, 89.999991416931152 ],
 					"varname" : "helper_gamma",
 					"viewvisibility" : 1
 				}
@@ -13273,7 +13258,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 413.0, 1942.0, 112.0, 38.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 410.0, 458.0, 112.0, 38.0 ],
+					"presentation_rect" : [ 401.265817523002625, 449.367082715034485, 112.0, 38.0 ],
 					"text" : "gamma",
 					"textcolor" : [ 0.050980392156863, 0.050980392156863, 0.050980392156863, 1.0 ],
 					"varname" : "gamma_label"
@@ -13299,7 +13284,7 @@
 					"outlettype" : [ "signal", "signal", "" ],
 					"patching_rect" : [ 5.0, 1978.0, 401.300000000000011, 247.300000000000011 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 399.99997091293335, 498.630100727081299, 386.301341772079468, 254.794502019882202 ],
+					"presentation_rect" : [ 391.139235377311707, 489.873411297798157, 386.301341772079468, 254.794502019882202 ],
 					"varname" : "mod_delta",
 					"viewvisibility" : 1
 				}
@@ -13324,7 +13309,7 @@
 					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 413.0, 2170.0, 109.799999999999997, 46.700000000000003 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 400.0, 737.0, 379.452027201652527, 40.383615136146545 ],
+					"presentation_rect" : [ 391.139235377311707, 727.848091721534729, 379.452027201652527, 40.383615136146545 ],
 					"varname" : "lyra_delta",
 					"viewvisibility" : 1
 				}
@@ -13344,12 +13329,12 @@
 					"maxclass" : "bpatcher",
 					"name" : "MCHelper.maxpat",
 					"numinlets" : 3,
-					"numoutlets" : 2,
+					"numoutlets" : 3,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "int" ],
+					"outlettype" : [ "", "int", "int" ],
 					"patching_rect" : [ 413.0, 1978.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 399.999961853027344, 777.499925851821899, 385.129073202610016, 93.749991059303284 ],
+					"presentation_rect" : [ 391.139235377311707, 768.354420304298401, 385.129073202610016, 93.749991059303284 ],
 					"varname" : "helper_delta",
 					"viewvisibility" : 1
 				}
@@ -15870,7 +15855,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1841.0, 84.0, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1195.08193302154541, 454.098347663879395, 391.12903505563736, 418.548390090465546 ],
+					"presentation_rect" : [ 1173.41770613193512, 445.569614410400391, 383.249495506286621, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-alpha"
 				}
@@ -15887,7 +15872,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1744.117613792419434, 83.823527812957764, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ -4.166666507720947, 454.166649341583252, 389.516131818294525, 418.548390090465546 ],
+					"presentation_rect" : [ -3.797468304634094, 445.569614410400391, 381.983672738075256, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-delta"
 				}
@@ -15904,7 +15889,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1695.588202953338623, 83.823527812957764, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 394.0, 454.0, 391.12903505563736, 418.548390090465546 ],
+					"presentation_rect" : [ 384.810121536254883, 445.569614410400391, 384.810121536254883, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-gamma"
 				}
@@ -15921,7 +15906,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1793.0, 84.0, 38.235293388366699, 40.543763637542725 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 793.442600250244141, 454.098347663879395, 388.709680199623108, 418.548390090465546 ],
+					"presentation_rect" : [ 779.746825218200684, 445.569614410400391, 383.544298768043518, 418.987336277961731 ],
 					"proportion" : 0.5,
 					"varname" : "panel-beta"
 				}
@@ -16036,7 +16021,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2021.211969375610352, 599.999947071075439, 54.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 583.582068681716919, 910.447728633880615, 54.0, 22.0 ],
+					"presentation_rect" : [ 137.974681735038757, 941.772139549255371, 54.0, 22.0 ],
 					"varname" : "fadertarget_bank3_menu"
 				}
 
@@ -16147,7 +16132,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2351.211969375610352, 599.999947071075439, 54.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 655.223857164382935, 910.447728633880615, 54.0, 22.0 ],
+					"presentation_rect" : [ 208.860756754875183, 941.772139549255371, 54.0, 22.0 ],
 					"varname" : "fadertarget_bank4_menu"
 				}
 
@@ -18083,7 +18068,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 880.0, 2250.0, 44.0, 48.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1020.0, 893.0, 44.0, 48.0 ],
+					"presentation_rect" : [ 499.999993443489075, 931.645557403564453, 44.0, 48.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_exponent" : 1.6,
@@ -18114,7 +18099,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 935.0, 2255.0, 20.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1070.0, 905.0, 20.0, 20.0 ],
+					"presentation_rect" : [ 550.632904171943665, 943.037962317466736, 20.0, 20.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_enum" : [ "off", "on" ],
@@ -18141,7 +18126,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 960.0, 2255.0, 66.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1092.0, 905.0, 66.0, 20.0 ],
+					"presentation_rect" : [ 572.151891231536865, 926.582266330718994, 66.0, 20.0 ],
 					"text" : "mono lows"
 				}
 
@@ -18919,7 +18904,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 1540.0, 2080.0, 44.0, 48.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1180.0, 893.0, 44.0, 48.0 ],
+					"presentation_rect" : [ 301.26581883430481, 869.620241761207581, 44.0, 48.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_initial" : [ 0.9 ],
@@ -18948,7 +18933,7 @@
 					"parameter_enable" : 1,
 					"patching_rect" : [ 1600.0, 2090.0, 20.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1230.0, 905.0, 20.0, 20.0 ],
+					"presentation_rect" : [ 351.898729562759399, 882.278469443321228, 20.0, 20.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_enum" : [ "fast", "slow" ],
@@ -18975,7 +18960,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1625.0, 2090.0, 70.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1252.0, 905.0, 70.0, 20.0 ],
+					"presentation_rect" : [ 373.4177166223526, 882.278469443321228, 70.0, 20.0 ],
 					"text" : "slow (all)"
 				}
 
@@ -19036,7 +19021,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2674.466666865348998, 1513.333297252655029, 75.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1339.683942079544067, 919.0, 75.0, 22.0 ],
+					"presentation_rect" : [ 1981.012632250785828, 824.05062210559845, 75.0, 22.0 ],
 					"text" : "loadmess 5."
 				}
 
@@ -19052,7 +19037,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2674.466666865348998, 1538.333296656608582, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1339.683942079544067, 943.096386432647705, 60.0, 22.0 ],
+					"presentation_rect" : [ 1981.012632250785828, 848.10125470161438, 60.0, 22.0 ],
 					"varname" : "env_atk_fast_min"
 				}
 
@@ -19065,7 +19050,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 2736.13333206176776, 1538.333296656608582, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1401.129727482795715, 943.096386432647705, 85.0, 20.0 ],
+					"presentation_rect" : [ 2041.772125124931335, 848.10125470161438, 85.0, 20.0 ],
 					"text" : "atk fast min"
 				}
 
@@ -19079,7 +19064,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2824.466663289070311, 1513.333297252655029, 93.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1489.081537961959839, 919.0, 87.0, 22.0 ],
+					"presentation_rect" : [ 2129.113896131515503, 824.05062210559845, 87.0, 22.0 ],
 					"text" : "loadmess 100."
 				}
 
@@ -19095,7 +19080,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2824.466663289070311, 1538.333296656608582, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1489.081537961959839, 943.096386432647705, 60.0, 22.0 ],
+					"presentation_rect" : [ 2129.113896131515503, 848.10125470161438, 60.0, 22.0 ],
 					"varname" : "env_atk_fast_max"
 				}
 
@@ -19108,7 +19093,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 2886.133328485489074, 1538.333296656608582, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1551.732142686843872, 943.096386432647705, 85.0, 20.0 ],
+					"presentation_rect" : [ 2192.40503454208374, 848.10125470161438, 85.0, 20.0 ],
 					"text" : "atk fast max"
 				}
 
@@ -19122,7 +19107,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2974.466659712791625, 1513.333297252655029, 93.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1639.683953166007996, 919.0, 87.0, 22.0 ],
+					"presentation_rect" : [ 2281.012628316879272, 824.05062210559845, 87.0, 22.0 ],
 					"text" : "loadmess 100."
 				}
 
@@ -19138,7 +19123,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2974.466659712791625, 1538.333296656608582, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1639.683953166007996, 943.096386432647705, 60.0, 22.0 ],
+					"presentation_rect" : [ 2281.012628316879272, 848.10125470161438, 60.0, 22.0 ],
 					"varname" : "env_atk_slow_min"
 				}
 
@@ -19151,7 +19136,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3036.133324909210387, 1538.333296656608582, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1701.129738569259644, 943.096386432647705, 85.0, 20.0 ],
+					"presentation_rect" : [ 2341.77212119102478, 848.10125470161438, 85.0, 20.0 ],
 					"text" : "atk slow min"
 				}
 
@@ -19165,7 +19150,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 3124.466656136512938, 1513.333297252655029, 100.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1789.081549048423767, 919.0, 100.0, 22.0 ],
+					"presentation_rect" : [ 2429.113892197608948, 824.05062210559845, 100.0, 22.0 ],
 					"text" : "loadmess 10000."
 				}
 
@@ -19181,7 +19166,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3124.466656136512938, 1538.333296656608582, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1789.081549048423767, 943.096386432647705, 60.0, 22.0 ],
+					"presentation_rect" : [ 2429.113892197608948, 848.10125470161438, 60.0, 22.0 ],
 					"varname" : "env_atk_slow_max"
 				}
 
@@ -19194,7 +19179,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3186.1333213329317, 1538.333296656608582, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1851.7321537733078, 943.096386432647705, 85.0, 20.0 ],
+					"presentation_rect" : [ 2492.405030608177185, 848.10125470161438, 85.0, 20.0 ],
 					"text" : "atk slow max"
 				}
 
@@ -19208,7 +19193,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2674.466666865348998, 1563.333296060562134, 75.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1339.683942079544067, 968.397592186927795, 75.0, 22.0 ],
+					"presentation_rect" : [ 1981.012632250785828, 873.417710065841675, 75.0, 22.0 ],
 					"text" : "loadmess 5."
 				}
 
@@ -19224,7 +19209,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2674.466666865348998, 1588.333295464515686, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1339.683942079544067, 993.698797941207886, 60.0, 22.0 ],
+					"presentation_rect" : [ 1981.012632250785828, 898.73416543006897, 60.0, 22.0 ],
 					"varname" : "env_rls_fast_min"
 				}
 
@@ -19237,7 +19222,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 2736.13333206176776, 1588.333295464515686, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1401.129727482795715, 993.698797941207886, 85.0, 20.0 ],
+					"presentation_rect" : [ 2041.772125124931335, 898.73416543006897, 85.0, 20.0 ],
 					"text" : "rls fast min"
 				}
 
@@ -19251,7 +19236,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2824.466663289070311, 1563.333296060562134, 93.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1489.081537961959839, 968.397592186927795, 93.0, 22.0 ],
+					"presentation_rect" : [ 2129.113896131515503, 873.417710065841675, 93.0, 22.0 ],
 					"text" : "loadmess 2000."
 				}
 
@@ -19267,7 +19252,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2824.466663289070311, 1588.333295464515686, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1489.081537961959839, 993.698797941207886, 60.0, 22.0 ],
+					"presentation_rect" : [ 2129.113896131515503, 898.73416543006897, 60.0, 22.0 ],
 					"varname" : "env_rls_fast_max"
 				}
 
@@ -19280,7 +19265,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 2886.133328485489074, 1588.333295464515686, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1551.732142686843872, 993.698797941207886, 85.0, 20.0 ],
+					"presentation_rect" : [ 2192.40503454208374, 898.73416543006897, 85.0, 20.0 ],
 					"text" : "rls fast max"
 				}
 
@@ -19294,7 +19279,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 2974.466659712791625, 1563.333296060562134, 93.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1639.683953166007996, 968.397592186927795, 93.0, 22.0 ],
+					"presentation_rect" : [ 2281.012628316879272, 873.417710065841675, 93.0, 22.0 ],
 					"text" : "loadmess 1000."
 				}
 
@@ -19310,7 +19295,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 2974.466659712791625, 1588.333295464515686, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1639.683953166007996, 993.698797941207886, 60.0, 22.0 ],
+					"presentation_rect" : [ 2281.012628316879272, 898.73416543006897, 60.0, 22.0 ],
 					"varname" : "env_rls_slow_min"
 				}
 
@@ -19323,7 +19308,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3036.133324909210387, 1588.333295464515686, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1701.129738569259644, 993.698797941207886, 85.0, 20.0 ],
+					"presentation_rect" : [ 2341.77212119102478, 898.73416543006897, 85.0, 20.0 ],
 					"text" : "rls slow min"
 				}
 
@@ -19337,7 +19322,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 3124.466656136512938, 1563.333296060562134, 100.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1789.081549048423767, 968.397592186927795, 100.0, 22.0 ],
+					"presentation_rect" : [ 2429.113892197608948, 873.417710065841675, 100.0, 22.0 ],
 					"text" : "loadmess 30000."
 				}
 
@@ -19353,7 +19338,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3124.466656136512938, 1588.333295464515686, 60.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1789.081549048423767, 993.698797941207886, 60.0, 22.0 ],
+					"presentation_rect" : [ 2429.113892197608948, 898.73416543006897, 60.0, 22.0 ],
 					"varname" : "env_rls_slow_max"
 				}
 
@@ -19366,7 +19351,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3186.1333213329317, 1588.333295464515686, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1851.7321537733078, 993.698797941207886, 85.0, 20.0 ],
+					"presentation_rect" : [ 2492.405030608177185, 898.73416543006897, 85.0, 20.0 ],
 					"text" : "rls slow max"
 				}
 
@@ -19387,14 +19372,14 @@
 , 			{
 				"box" : 				{
 					"fontname" : "Helvetica",
-					"fontsize" : 30.0,
+					"fontsize" : 24.0,
 					"id" : "obj-cue-2",
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 3720.0, 70.0, 80.0, 36.0 ],
+					"patching_rect" : [ 3720.0, 70.0, 66.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 31.0, 120.0, 36.0 ],
+					"presentation_rect" : [ 701.265813589096069, 882.075937747955322, 66.0, 30.0 ],
 					"text" : "cues",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ]
 				}
@@ -19504,7 +19489,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-11",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19514,7 +19499,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 79.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 701.265813589096069, 915.189861416816711, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "1  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19542,7 +19527,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-13",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19552,7 +19537,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3470.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 137.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 807.594926118850708, 915.189861416816711, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "2  keys",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19580,7 +19565,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-15",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19590,7 +19575,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3540.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 195.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 915.189861416816711, 915.189861416816711, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "3  noCore",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19618,7 +19603,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-17",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19628,7 +19613,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3610.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 253.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1021.51897394657135, 915.189861416816711, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "4  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19656,7 +19641,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-19",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19666,7 +19651,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3680.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 79.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 701.265813589096069, 950.632898926734924, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "5  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19694,7 +19679,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-21",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19704,7 +19689,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3750.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 137.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 807.594926118850708, 950.632898926734924, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "6  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19732,7 +19717,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-23",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19742,7 +19727,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3820.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 195.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 915.189861416816711, 950.632898926734924, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "7  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19770,7 +19755,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-25",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19780,7 +19765,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3890.0, 570.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 253.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1021.51897394657135, 950.632898926734924, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "8  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19817,7 +19802,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 200.0, 40.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 315.0, 64.0, 40.0 ],
+					"presentation_rect" : [ 703.797459125518799, 992.405050277709961, 41.772151350975037, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "◀",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19842,7 +19827,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3450.0, 200.0, 40.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1680.0, 315.0, 64.0, 40.0 ],
+					"presentation_rect" : [ 754.430369853973389, 992.405050277709961, 41.772151350975037, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "▶",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19882,7 +19867,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-31",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19892,7 +19877,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3500.0, 200.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 315.0, 66.0, 40.0 ],
+					"presentation_rect" : [ 807.594926118850708, 992.405050277709961, 65.822783946990967, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "store",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19908,7 +19893,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.95, 0.8, 0.3, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-cue-32",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -19918,7 +19903,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3570.0, 200.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1824.0, 315.0, 66.0, 40.0 ],
+					"presentation_rect" : [ 1021.51897394657135, 992.405050277709961, 65.822783946990967, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "delete",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -19968,7 +19953,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3640.0, 200.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1800.0, 35.0, 90.0, 32.0 ],
+					"presentation_rect" : [ 1048.10125207901001, 883.544292211532593, 69.620252251625061, 24.05063259601593 ],
 					"rounded" : 4.0,
 					"text" : "lock",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -20005,7 +19990,8 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 300.0, 200.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 363.0, 190.0, 26.0 ],
+					"presentation_rect" : [ 883.544292211532593, 992.405050277709961, 129.113922357559204, 20.253164291381836 ],
+					"text" : "keys",
 					"varname" : "cue_name"
 				}
 
@@ -20035,7 +20021,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3620.0, 300.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1806.0, 363.0, 46.0, 22.0 ],
+					"presentation_rect" : [ 807.594926118850708, 886.075937747955322, 45.569619655609131, 22.0 ],
 					"varname" : "cue_glide"
 				}
 
@@ -20073,7 +20059,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3680.0, 300.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1854.0, 366.0, 40.0, 22.0 ],
+					"presentation_rect" : [ 855.164545774459839, 886.075937747955322, 40.506328582763672, 22.0 ],
 					"text" : "ms"
 				}
 
@@ -20086,22 +20072,20 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 3700.0, 330.0, 120.0, 20.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 341.0, 190.0, 20.0 ],
 					"text" : "name (enter to set)"
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"fontsize" : 12.0,
+					"fontsize" : 10.0,
 					"id" : "obj-cue-44",
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 3740.0, 300.0, 60.0, 20.0 ],
+					"patching_rect" : [ 3740.0, 300.0, 53.0, 18.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1806.0, 341.0, 80.0, 20.0 ],
+					"presentation_rect" : [ 777.215179681777954, 888.075937747955322, 70.886075019836426, 18.0 ],
 					"text" : "glide"
 				}
 
@@ -20115,8 +20099,6 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 3400.0, 540.0, 300.0, 19.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 395.0, 280.0, 19.0 ],
 					"text" : "undefined, saved",
 					"varname" : "cue_status"
 				}
@@ -20141,7 +20123,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 800.0, 290.0, 22.0 ],
-					"restore" : [ 0.0, 0.01, 0.0, 0.386749887466431, 0.27, 0.14, 0.0, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20217,7 +20199,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 800.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20236,7 +20218,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 830.0, 290.0, 22.0 ],
-					"restore" : [ 0.0, 0.448577847788411, 0.16, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20312,7 +20294,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 830.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20331,7 +20313,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 860.0, 290.0, 22.0 ],
-					"restore" : [ 0.51, 0.07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20407,7 +20389,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 860.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20426,7 +20408,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 890.0, 321.0, 22.0 ],
-					"restore" : [ 0.0, 0.35, 0.0, 0.28, 0.0, 0.0, 0.0, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20502,7 +20484,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 890.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20521,7 +20503,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 920.0, 293.0, 22.0 ],
-					"restore" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.54, 0.11 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20616,7 +20598,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 950.0, 290.0, 22.0 ],
-					"restore" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.49372648900555, 0.15, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20692,7 +20674,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 950.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20711,7 +20693,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 980.0, 314.0, 22.0 ],
-					"restore" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.438362792230422, 0.180298268410467 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20787,7 +20769,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 980.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20806,7 +20788,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 1010.0, 290.0, 22.0 ],
-					"restore" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"restore" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20895,23 +20877,6 @@
 			}
 , 			{
 				"box" : 				{
-					"angle" : 270.0,
-					"bgcolor" : [ 0.796078431372549, 0.749019607843137, 0.686274509803922, 1 ],
-					"id" : "obj-cue-panel",
-					"maxclass" : "panel",
-					"mode" : 0,
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 3400.0, 40.0, 38.0, 40.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 1600.0, 22.0, 300.0, 419.0 ],
-					"proportion" : 0.5,
-					"varname" : "panel-cues"
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"id" : "obj-43",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
@@ -20938,14 +20903,14 @@
 , 			{
 				"box" : 				{
 					"fontname" : "Helvetica",
-					"fontsize" : 30.0,
+					"fontsize" : 24.0,
 					"id" : "obj-tun-2",
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 4020.0, 1220.0, 120.0, 36.0 ],
+					"patching_rect" : [ 4020.0, 1220.0, 99.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 463.0, 140.0, 36.0 ],
+					"presentation_rect" : [ 1155.696187376976013, 886.075937747955322, 90.0, 30.0 ],
 					"text" : "tunings",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ]
 				}
@@ -21068,7 +21033,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-11",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21078,7 +21043,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 511.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1155.696187376976013, 920.25315248966217, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "1  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21106,7 +21071,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-13",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21116,7 +21081,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3470.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 569.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1262.025299906730652, 920.25315248966217, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "2  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21144,7 +21109,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-15",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21154,7 +21119,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3540.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 627.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1368.354412436485291, 920.25315248966217, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "3  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21182,7 +21147,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-17",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21192,7 +21157,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3610.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 685.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1475.949347734451294, 920.25315248966217, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "4  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21220,7 +21185,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-19",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21230,7 +21195,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3680.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 511.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1155.696187376976013, 955.696189999580383, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "5  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21258,7 +21223,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-21",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21268,7 +21233,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3750.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 569.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1262.025299906730652, 955.696189999580383, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "6  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21296,7 +21261,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-23",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21306,7 +21271,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3820.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 627.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1368.354412436485291, 955.696189999580383, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "7  -",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21334,7 +21299,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-25",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21344,7 +21309,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3890.0, 1720.0, 64.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 685.0, 136.0, 50.0 ],
+					"presentation_rect" : [ 1475.949347734451294, 955.696189999580383, 96.202530384063721, 21.518987059593201 ],
 					"rounded" : 4.0,
 					"text" : "8  tuning 8",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21381,7 +21346,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 1350.0, 40.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 747.0, 64.0, 40.0 ],
+					"presentation_rect" : [ 1155.696187376976013, 991.139227509498596, 41.772151350975037, 17.721518754959106 ],
 					"rounded" : 4.0,
 					"text" : "◀",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21406,7 +21371,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3450.0, 1350.0, 40.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1680.0, 747.0, 64.0, 40.0 ],
+					"presentation_rect" : [ 1208.860743641853333, 991.139227509498596, 41.772151350975037, 17.721518754959106 ],
 					"rounded" : 4.0,
 					"text" : "▶",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21446,7 +21411,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-31",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21456,7 +21421,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3500.0, 1350.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1752.0, 747.0, 66.0, 40.0 ],
+					"presentation_rect" : [ 1262.025299906730652, 988.607581973075867, 65.822783946990967, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "store",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21472,7 +21437,7 @@
 					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
 					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
 					"fontname" : "Helvetica",
-					"fontsize" : 16.0,
+					"fontsize" : 14.0,
 					"id" : "obj-tun-32",
 					"maxclass" : "textbutton",
 					"mode" : 1,
@@ -21482,7 +21447,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3570.0, 1350.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1824.0, 747.0, 66.0, 40.0 ],
+					"presentation_rect" : [ 1475.949347734451294, 988.607581973075867, 60.759492874145508, 20.253164291381836 ],
 					"rounded" : 4.0,
 					"text" : "delete",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21532,7 +21497,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3640.0, 1350.0, 60.0, 26.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1800.0, 467.0, 90.0, 32.0 ],
+					"presentation_rect" : [ 1502.531625866889954, 888.607583284378052, 69.620252251625061, 24.05063259601593 ],
 					"rounded" : 4.0,
 					"text" : "lock",
 					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
@@ -21569,7 +21534,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3400.0, 1450.0, 200.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 795.0, 190.0, 26.0 ],
+					"presentation_rect" : [ 1335.443020462989807, 988.607581973075867, 130.379745125770569, 20.253164291381836 ],
 					"varname" : "tune_name"
 				}
 
@@ -21599,7 +21564,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 3620.0, 1450.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1806.0, 795.0, 46.0, 22.0 ],
+					"presentation_rect" : [ 1294.936691880226135, 889.873406052589417, 45.569619655609131, 22.0 ],
 					"varname" : "tune_glide"
 				}
 
@@ -21637,7 +21602,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3680.0, 1450.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1854.0, 798.0, 40.0, 22.0 ],
+					"presentation_rect" : [ 1348.101248145103455, 889.873406052589417, 40.506328582763672, 22.0 ],
 					"text" : "ms"
 				}
 
@@ -21651,21 +21616,21 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3700.0, 1480.0, 120.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 773.0, 190.0, 20.0 ],
+					"presentation_rect" : [ 1610.126561164855957, 764.556951999664307, 190.0, 20.0 ],
 					"text" : "name (enter to set)"
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"fontsize" : 12.0,
+					"fontsize" : 10.0,
 					"id" : "obj-tun-44",
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 3740.0, 1450.0, 60.0, 20.0 ],
+					"patching_rect" : [ 3740.0, 1450.0, 53.0, 18.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1806.0, 773.0, 80.0, 20.0 ],
+					"presentation_rect" : [ 1262.025299906730652, 892.405051589012146, 70.886075019836426, 18.0 ],
 					"text" : "glide"
 				}
 
@@ -21680,7 +21645,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 3400.0, 1690.0, 300.0, 19.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1610.0, 827.0, 280.0, 19.0 ],
+					"presentation_rect" : [ 1610.126561164855957, 818.987331032752991, 280.0, 19.0 ],
 					"text" : "undefined, saved",
 					"varname" : "tune_status"
 				}
@@ -24281,6 +24246,156 @@
 				}
 
 			}
+, 			{
+				"box" : 				{
+					"angle" : 270.0,
+					"bgcolor" : [ 0.796078431372549, 0.749019607843137, 0.686274509803922, 1 ],
+					"id" : "obj-tun-panel",
+					"maxclass" : "panel",
+					"mode" : 0,
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 1190.0, 38.0, 40.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1144.30378246307373, 879.746823906898499, 440.506323337554932, 141.265820801258087 ],
+					"proportion" : 0.5,
+					"varname" : "panel-tunings"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"angle" : 270.0,
+					"bgcolor" : [ 0.796078431372549, 0.749019607843137, 0.686274509803922, 1 ],
+					"id" : "obj-cue-panel",
+					"maxclass" : "panel",
+					"mode" : 0,
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 40.0, 38.0, 40.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 689.873408675193787, 878.481001138687134, 440.506323337554932, 140.253162652254105 ],
+					"proportion" : 0.5,
+					"varname" : "panel-cues"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-594",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 1586.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_gamma"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-595",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 1776.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_delta"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-596",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 1966.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_beta"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-597",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 2156.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_alpha"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-598",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 2346.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_bass"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-599",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 2536.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_tenor"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-600",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 2726.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_alto"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-601",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 2916.0, 1010.0, 29.5, 22.0 ],
+					"text" : "t b",
+					"varname" : "drone_target_soprano"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-602",
+					"linecount" : 2,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 2160.0, 860.0, 700.0, 33.0 ],
+					"text" : "Drone targets its voice: a Push track-below press, or a click on a panel's Drone toggle (MCHelper's 'clicked' outlet), bangs that voice's scene button, like a pad. Cue and snapshot recall set drone_<voice> and don't retarget."
+				}
+
+			}
  ],
 		"lines" : [ 			{
 				"patchline" : 				{
@@ -24318,6 +24433,13 @@
 					"destination" : [ "obj-447", 0 ],
 					"order" : 0,
 					"source" : [ "obj-10", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-601", 0 ],
+					"source" : [ "obj-10", 2 ]
 				}
 
 			}
@@ -24634,6 +24756,13 @@
 					"destination" : [ "obj-444", 0 ],
 					"order" : 0,
 					"source" : [ "obj-13", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-600", 0 ],
+					"source" : [ "obj-13", 2 ]
 				}
 
 			}
@@ -25014,6 +25143,13 @@
 					"destination" : [ "obj-441", 0 ],
 					"order" : 0,
 					"source" : [ "obj-18", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-599", 0 ],
+					"source" : [ "obj-18", 2 ]
 				}
 
 			}
@@ -25408,6 +25544,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-597", 0 ],
+					"source" : [ "obj-309", 2 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-156", 1 ],
 					"source" : [ "obj-311", 2 ]
 				}
@@ -25463,6 +25606,13 @@
 					"destination" : [ "obj-432", 0 ],
 					"order" : 0,
 					"source" : [ "obj-313", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-596", 0 ],
+					"source" : [ "obj-313", 2 ]
 				}
 
 			}
@@ -25528,6 +25678,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-594", 0 ],
+					"source" : [ "obj-317", 2 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-159", 1 ],
 					"source" : [ "obj-319", 2 ]
 				}
@@ -25583,6 +25740,13 @@
 					"destination" : [ "obj-429", 0 ],
 					"order" : 0,
 					"source" : [ "obj-321", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-595", 0 ],
+					"source" : [ "obj-321", 2 ]
 				}
 
 			}
@@ -26916,6 +27080,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-424", 0 ],
+					"order" : 1,
+					"source" : [ "obj-425", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-594", 0 ],
+					"order" : 0,
 					"source" : [ "obj-425", 0 ]
 				}
 
@@ -26946,6 +27119,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-427", 0 ],
+					"order" : 1,
+					"source" : [ "obj-428", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-595", 0 ],
+					"order" : 0,
 					"source" : [ "obj-428", 0 ]
 				}
 
@@ -26983,6 +27165,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-430", 0 ],
+					"order" : 1,
+					"source" : [ "obj-431", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-596", 0 ],
+					"order" : 0,
 					"source" : [ "obj-431", 0 ]
 				}
 
@@ -27013,6 +27204,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-433", 0 ],
+					"order" : 1,
+					"source" : [ "obj-434", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-597", 0 ],
+					"order" : 0,
 					"source" : [ "obj-434", 0 ]
 				}
 
@@ -27043,6 +27243,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-436", 0 ],
+					"order" : 1,
+					"source" : [ "obj-437", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-598", 0 ],
+					"order" : 0,
 					"source" : [ "obj-437", 0 ]
 				}
 
@@ -27081,6 +27290,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-439", 0 ],
+					"order" : 1,
+					"source" : [ "obj-440", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-599", 0 ],
+					"order" : 0,
 					"source" : [ "obj-440", 0 ]
 				}
 
@@ -27111,6 +27329,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-442", 0 ],
+					"order" : 1,
+					"source" : [ "obj-443", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-600", 0 ],
+					"order" : 0,
 					"source" : [ "obj-443", 0 ]
 				}
 
@@ -27141,6 +27368,15 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-445", 0 ],
+					"order" : 1,
+					"source" : [ "obj-446", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-601", 0 ],
+					"order" : 0,
 					"source" : [ "obj-446", 0 ]
 				}
 
@@ -28326,6 +28562,48 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-329", 0 ],
+					"source" : [ "obj-594", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-332", 0 ],
+					"source" : [ "obj-595", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-326", 0 ],
+					"source" : [ "obj-596", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-323", 0 ],
+					"source" : [ "obj-597", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-37", 0 ],
+					"source" : [ "obj-598", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-20", 0 ],
+					"source" : [ "obj-599", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-70", 1 ],
 					"source" : [ "obj-60", 1 ]
 				}
@@ -28335,6 +28613,20 @@
 				"patchline" : 				{
 					"destination" : [ "obj-70", 0 ],
 					"source" : [ "obj-60", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-35", 0 ],
+					"source" : [ "obj-600", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-33", 0 ],
+					"source" : [ "obj-601", 0 ]
 				}
 
 			}
@@ -28966,6 +29258,13 @@
 					"destination" : [ "obj-438", 0 ],
 					"order" : 0,
 					"source" : [ "obj-9", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-598", 0 ],
+					"source" : [ "obj-9", 2 ]
 				}
 
 			}
@@ -29921,7 +30220,6 @@
 			"obj-103" : [ "2[31]", "2", 0 ],
 			"obj-10::obj-20" : [ "live.menu[3]", "live.menu", 0 ],
 			"obj-10::obj-4" : [ "live.dial[3]", "Gobal Freq", 0 ],
-			"obj-10::obj-6" : [ "toggle[2]", "toggle", 0 ],
 			"obj-11::obj-104" : [ "-[21]", "1", 0 ],
 			"obj-11::obj-105" : [ "-[25]", "1", 0 ],
 			"obj-11::obj-106" : [ "-[22]", "1", 0 ],
@@ -29957,7 +30255,6 @@
 			"obj-12::obj-92" : [ "number[23]", "number[2]", 0 ],
 			"obj-13::obj-20" : [ "live.menu[5]", "live.menu", 0 ],
 			"obj-13::obj-4" : [ "live.dial[7]", "Gobal Freq", 0 ],
-			"obj-13::obj-6" : [ "toggle[1]", "toggle", 0 ],
 			"obj-14::obj-104" : [ "-[32]", "1", 0 ],
 			"obj-14::obj-105" : [ "-[36]", "1", 0 ],
 			"obj-14::obj-106" : [ "-[37]", "1", 0 ],
@@ -30011,7 +30308,6 @@
 			"obj-181" : [ "2", "2", 0 ],
 			"obj-18::obj-20" : [ "live.menu[8]", "live.menu", 0 ],
 			"obj-18::obj-4" : [ "live.dial[10]", "Gobal Freq", 0 ],
-			"obj-18::obj-6" : [ "toggle", "toggle", 0 ],
 			"obj-19::obj-104" : [ "-[48]", "1", 0 ],
 			"obj-19::obj-105" : [ "-[50]", "1", 0 ],
 			"obj-19::obj-106" : [ "-[54]", "1", 0 ],
@@ -30084,7 +30380,6 @@
 			"obj-308::obj-92" : [ "number[3]", "number[2]", 0 ],
 			"obj-309::obj-20" : [ "live.menu[2]", "live.menu", 0 ],
 			"obj-309::obj-4" : [ "live.dial[2]", "Gobal Freq", 0 ],
-			"obj-309::obj-6" : [ "toggle[4]", "toggle", 0 ],
 			"obj-311::obj-104" : [ "-[80]", "1", 0 ],
 			"obj-311::obj-105" : [ "-[81]", "1", 0 ],
 			"obj-311::obj-106" : [ "-[82]", "1", 0 ],
@@ -30120,7 +30415,6 @@
 			"obj-312::obj-92" : [ "number[6]", "number[2]", 0 ],
 			"obj-313::obj-20" : [ "live.menu[4]", "live.menu", 0 ],
 			"obj-313::obj-4" : [ "live.dial[4]", "Gobal Freq", 0 ],
-			"obj-313::obj-6" : [ "toggle[5]", "toggle", 0 ],
 			"obj-315::obj-104" : [ "-[96]", "1", 0 ],
 			"obj-315::obj-105" : [ "-[97]", "1", 0 ],
 			"obj-315::obj-106" : [ "-[98]", "1", 0 ],
@@ -30156,7 +30450,6 @@
 			"obj-316::obj-92" : [ "number[9]", "number[2]", 0 ],
 			"obj-317::obj-20" : [ "live.menu[6]", "live.menu", 0 ],
 			"obj-317::obj-4" : [ "live.dial[5]", "Gobal Freq", 0 ],
-			"obj-317::obj-6" : [ "toggle[6]", "toggle", 0 ],
 			"obj-319::obj-104" : [ "-[112]", "1", 0 ],
 			"obj-319::obj-105" : [ "-[113]", "1", 0 ],
 			"obj-319::obj-106" : [ "-[114]", "1", 0 ],
@@ -30192,7 +30485,6 @@
 			"obj-320::obj-92" : [ "number[18]", "number[2]", 0 ],
 			"obj-321::obj-20" : [ "live.menu[7]", "live.menu", 0 ],
 			"obj-321::obj-4" : [ "live.dial[6]", "Gobal Freq", 0 ],
-			"obj-321::obj-6" : [ "toggle[7]", "toggle", 0 ],
 			"obj-323" : [ "pushtext[1]", "pushtext22", 0 ],
 			"obj-326" : [ "pushtext[2]", "pushtext22", 0 ],
 			"obj-329" : [ "pushtext[3]", "pushtext22", 0 ],
@@ -30358,7 +30650,6 @@
 			"obj-99" : [ "2[28]", "2", 0 ],
 			"obj-9::obj-20" : [ "live.menu[1]", "live.menu", 0 ],
 			"obj-9::obj-4" : [ "live.dial[1]", "Gobal Freq", 0 ],
-			"obj-9::obj-6" : [ "toggle[3]", "toggle", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
 					"index" : 0,
@@ -30885,10 +31176,6 @@
 					"parameter_longname" : "live.dial[2]"
 				}
 ,
-				"obj-309::obj-6" : 				{
-					"parameter_longname" : "toggle[4]"
-				}
-,
 				"obj-311::obj-104" : 				{
 					"parameter_longname" : "-[80]"
 				}
@@ -31027,10 +31314,6 @@
 ,
 				"obj-313::obj-4" : 				{
 					"parameter_longname" : "live.dial[4]"
-				}
-,
-				"obj-313::obj-6" : 				{
-					"parameter_longname" : "toggle[5]"
 				}
 ,
 				"obj-315::obj-104" : 				{
@@ -31173,10 +31456,6 @@
 					"parameter_longname" : "live.dial[5]"
 				}
 ,
-				"obj-317::obj-6" : 				{
-					"parameter_longname" : "toggle[6]"
-				}
-,
 				"obj-319::obj-104" : 				{
 					"parameter_longname" : "-[112]"
 				}
@@ -31309,10 +31588,6 @@
 					"parameter_longname" : "live.dial[6]"
 				}
 ,
-				"obj-321::obj-6" : 				{
-					"parameter_longname" : "toggle[7]"
-				}
-,
 				"obj-9::obj-4" : 				{
 					"parameter_longname" : "live.dial[1]"
 				}
@@ -31320,524 +31595,6 @@
 			}
 ,
 			"inherited_shortname" : 1
-		}
-,
-		"parameter_map" : 		{
-			"midi" : 			{
-				"live.button[56]" : 				{
-					"srcname" : "36.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[41]" : 				{
-					"srcname" : "37.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[42]" : 				{
-					"srcname" : "38.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[43]" : 				{
-					"srcname" : "39.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[55]" : 				{
-					"srcname" : "40.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[54]" : 				{
-					"srcname" : "41.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[45]" : 				{
-					"srcname" : "42.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[44]" : 				{
-					"srcname" : "43.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[40]" : 				{
-					"srcname" : "44.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[17]" : 				{
-					"srcname" : "45.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[18]" : 				{
-					"srcname" : "46.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[19]" : 				{
-					"srcname" : "47.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[39]" : 				{
-					"srcname" : "48.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[38]" : 				{
-					"srcname" : "49.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[21]" : 				{
-					"srcname" : "50.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[20]" : 				{
-					"srcname" : "51.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[16]" : 				{
-					"srcname" : "52.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[9]" : 				{
-					"srcname" : "53.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[10]" : 				{
-					"srcname" : "54.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[11]" : 				{
-					"srcname" : "55.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[15]" : 				{
-					"srcname" : "56.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[14]" : 				{
-					"srcname" : "57.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[13]" : 				{
-					"srcname" : "58.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[12]" : 				{
-					"srcname" : "59.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[8]" : 				{
-					"srcname" : "60.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[1]" : 				{
-					"srcname" : "61.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[2]" : 				{
-					"srcname" : "62.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[3]" : 				{
-					"srcname" : "63.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[7]" : 				{
-					"srcname" : "64.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[6]" : 				{
-					"srcname" : "65.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[5]" : 				{
-					"srcname" : "66.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[4]" : 				{
-					"srcname" : "67.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[28]" : 				{
-					"srcname" : "68.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[22]" : 				{
-					"srcname" : "69.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[24]" : 				{
-					"srcname" : "70.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[27]" : 				{
-					"srcname" : "71.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[25]" : 				{
-					"srcname" : "72.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[26]" : 				{
-					"srcname" : "73.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[23]" : 				{
-					"srcname" : "74.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[29]" : 				{
-					"srcname" : "75.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[65]" : 				{
-					"srcname" : "76.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[64]" : 				{
-					"srcname" : "77.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[62]" : 				{
-					"srcname" : "78.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[68]" : 				{
-					"srcname" : "79.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[63]" : 				{
-					"srcname" : "80.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[69]" : 				{
-					"srcname" : "81.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[67]" : 				{
-					"srcname" : "82.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[66]" : 				{
-					"srcname" : "83.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[48]" : 				{
-					"srcname" : "84.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[53]" : 				{
-					"srcname" : "85.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[49]" : 				{
-					"srcname" : "86.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[46]" : 				{
-					"srcname" : "87.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[52]" : 				{
-					"srcname" : "88.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[47]" : 				{
-					"srcname" : "89.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[51]" : 				{
-					"srcname" : "90.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[50]" : 				{
-					"srcname" : "91.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[37]" : 				{
-					"srcname" : "92.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[35]" : 				{
-					"srcname" : "93.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[31]" : 				{
-					"srcname" : "94.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[34]" : 				{
-					"srcname" : "95.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[30]" : 				{
-					"srcname" : "96.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[33]" : 				{
-					"srcname" : "97.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[36]" : 				{
-					"srcname" : "98.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-,
-				"live.button[32]" : 				{
-					"srcname" : "99.note.0.chan.midi",
-					"min" : 0.0,
-					"max" : 1.0,
-					"flags" : 3,
-					"trigger" : 1
-				}
-
-			}
-
 		}
 ,
 		"dependency_cache" : [ 			{

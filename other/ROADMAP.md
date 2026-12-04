@@ -233,12 +233,21 @@ It isn't recorded in an ADR yet.
 3. `[x]` **Drone on/off per voice** — the eight Push **track-below**
    buttons each toggle one voice's drone, and are lit while it's on:
    1 gamma, 2 delta, 3 beta, 4 alpha, 5 bass, 6 tenor, 7 alto,
-   8 soprano. Not tied to voice-select. Per voice: a toggle-mode
+   8 soprano. Per voice: a toggle-mode
    `live.text` paired with `jk.push @button trackNbelow @mode t`
    (yellow on, unlit off) sets MCHelper's drone toggle through new
    inlet 2. MCHelper's drone outlet → `change` → back to the
    `live.text`, so clicking the on-screen toggle updates the light
    without a feedback loop. Built and hardware-tested 2026-10-22.
+   **2026-12-04: drone now targets its voice.** A track-below press or
+   a click on a panel's Drone toggle also selects and highlights that
+   voice, like a pad: each feeds a `[t b]` (`drone_target_<voice>`)
+   that bangs the voice's scene button. MCHelper sets its toggle
+   silently from inlet 2 (`t i i` → `set $1`) and sends only real
+   clicks out a new outlet 2, "clicked", so cue and snapshot recall
+   (which set `drone_<voice>`) don't retarget. The toggle is no longer
+   a parameter, so snapshots hold drone only in `drone_<voice>`.
+   Tested via MCP 2026-12-04; Push press not yet tested on hardware.
    ([Notion](https://app.notion.com/p/4011a7ca1923812eb8cbdbb0c98eba82))
 
 3b. `[x]` **Per-voice master gain on rotary 2** — rotary 2 (CC 15) moves
