@@ -4,10 +4,40 @@ PCB projects (KiCad 10), brought over from the archived
 [schizophonic_remediation](https://github.com/cavewerk/schizophonic_remediation) repo.
 
 ```
-TMi-3/printed-june-2026/   the 4-channel TMi board as fabricated (June 2026 order)
-TMi-3/current/             TMi-3 with the changes made since that order
+TMi-3/printed-june-2026/   driver board v1.0, as fabricated (June 2026 order)
+TMi-3/current/             driver board v1.1: v1.0 re-spaced, tighter jack pads, barrel jack
+driver-board/v2.0/         driver board v2.0: 3.5 mm TS inputs, XLR outputs
 MagnetPCB/                 magnet board (MagnetPCB + NewMagnetPCB schematic)
 ```
+
+The **driver board** (formerly TMi-3, "Texatron module") switches 12 V through four
+electromagnets, one channel per voice. `TMi-3/` will move to `driver-board/v1.0` and
+`driver-board/v1.1`.
+
+## driver-board/v2.0
+
+Copied from v1.1 on 2026-11-17. Same circuit; only the connectors change:
+
+| | v1.1 | v2.0 |
+|---|---|---|
+| Inputs J5–J8 | Neutrik NMJ4HFD3 (¼") | MJ-3536NG 3.5 mm TS: tip (2) → input, sleeve (1) → GND, tip switch (3) unused |
+| Outputs J1–J4 | MJ-3536NG 3.5 mm: tip + switch → +12V, sleeve → drain | Neutrik NC3MAH male XLR: pin 2 → +12V, pin 3 → drain, pin 1 and shell unused |
+
+Schematic is done (ERC clean). On the board the connectors are swapped and placed: 3.5 mm
+inputs on the left edge, XLRs on the right edge, one per channel. The board is 15 mm wider
+than v1.1 (70 × 165 mm) so the XLR pins clear the +12V bus. Routed:
+- The input tips go to R1/R3/R5/R7 on F.Cu (0.3 mm).
+- XLR pin 2 goes to the bus on F.Cu (1 mm).
+- XLR pin 3 goes straight to the MOSFET drain on B.Cu (1 mm), passing under the bus.
+
+DRC: nothing unrouted and schematic parity is clean. The remaining warnings are the connector
+silkscreen running past the board edge and J9 differing from the library. Both are expected.
+
+## v1.0 output wiring bug
+
+MJ-3536NG pins are 1 = sleeve, 2 = tip, 3 = tip switch (datasheet). v1.0 put +12V on the tip
+switch only and left the tip unconnected, so a plugged-in cable opens the switch and the coil
+gets no supply. v1.1 ties tip and switch together.
 
 ## TMi-3/printed-june-2026
 

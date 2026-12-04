@@ -2454,6 +2454,96 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 130.81 72.39) (xy 127 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb84fc4-2c5c-4140-af49-f73d7d2cc7d2")
+	)
+	(junction
+		(at 130.81 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a5e858a-193a-4feb-a5f8-3e4c41642929")
+	)
+	(wire
+		(pts
+			(xy 129.54 97.79) (xy 128.27 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae78e09-aee1-40fb-866e-e89217ed2e9e")
+	)
+	(junction
+		(at 129.54 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1328c439-4b0f-46bc-8da7-66c9cd36c291")
+	)
+	(wire
+		(pts
+			(xy 129.54 144.78) (xy 128.27 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9042d5-e859-4dd2-b9b4-0ec5fb4d4d00")
+	)
+	(junction
+		(at 129.54 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05009472-4086-46ce-905b-ec323b41897a")
+	)
+	(wire
+		(pts
+			(xy 130.81 48.26) (xy 133.35 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460cabe3-7270-44f0-93a9-efe84f06f871")
+	)
+	(wire
+		(pts
+			(xy 130.81 48.26) (xy 130.81 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c959fa4d-a6a5-4d0c-94d3-e8d57904022c")
+	)
+	(junction
+		(at 130.81 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3edbf80-a29f-47d3-a5c7-808720a32575")
+	)
+	(wire
+		(pts
+			(xy 130.81 52.07) (xy 153.67 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049c8cc2-e191-4090-beff-d729ce8fecde")
+	)
+	(junction
+		(at 130.81 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c0fbcf4-5ed7-45b4-97b0-074acc230be4")
+	)
 	(junction
 		(at 156.21 46.99)
 		(diameter 0)
@@ -3054,7 +3144,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 72.39) (xy 127 72.39)
+			(xy 133.35 72.39) (xy 130.81 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3074,7 +3164,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 144.78) (xy 128.27 144.78)
+			(xy 132.08 144.78) (xy 129.54 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3224,7 +3314,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 97.79) (xy 128.27 97.79)
+			(xy 132.08 97.79) (xy 129.54 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3354,7 +3444,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 52.07) (xy 153.67 52.07)
+			(xy 127 52.07) (xy 130.81 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4004,7 +4094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "PCM_Capacitor_THT_AKL:CP_Radial_D10.0mm_P5.00mm_H20mm_Horizontal1_Supported"
 			(at 171.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4466,7 +4556,7 @@
 	)
 	(symbol
 		(lib_id "MJ-3536NG:MJ-3536NG")
-		(at 149.86 135.89 180)
+		(at 132.08 132.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4477,29 +4567,29 @@
 		(fields_autoplaced yes)
 		(uuid "2ba78f95-f4d9-4201-98ca-9b3253422faa")
 		(property "Reference" "J4"
-			(at 158.75 134.6199 0)
+			(at 138.43 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "MJ-3536NG"
-			(at 158.75 137.1599 0)
+			(at 138.43 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "MJ-3536NG:CUI_MJ-3536NG"
-			(at 133.35 40.97 0)
+		(property "Footprint" "Connector_Audio:MJ3536NG_Tighter_Pads"
+			(at 115.57 37.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +4601,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/mj-3536ng.pdf"
-			(at 133.35 -59.03 0)
+			(at 115.57 -62.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4523,7 +4613,7 @@
 			)
 		)
 		(property "Description" "3.5 mm, Mono, Right Angle, Through Hole, Isolated Ground, 2 Conductors, 1 Internal Switch, Audio Jack Connector"
-			(at 149.86 135.89 0)
+			(at 132.08 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,7 +4624,7 @@
 			)
 		)
 		(property "Height" "10.2"
-			(at 133.35 -259.03 0)
+			(at 115.57 -262.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4546,7 +4636,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-MJ-3536NG"
-			(at 133.35 -359.03 0)
+			(at 115.57 -362.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4558,7 +4648,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/MJ-3536NG?qs=WyjlAZoYn52nE%2FwqTkWWPA%3D%3D"
-			(at 133.35 -459.03 0)
+			(at 115.57 -462.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,7 +4660,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 133.35 -559.03 0)
+			(at 115.57 -562.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4582,7 +4672,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MJ-3536NG"
-			(at 133.35 -659.03 0)
+			(at 115.57 -662.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4594,7 +4684,7 @@
 			)
 		)
 		(property "PARTREV" "1.03"
-			(at 149.86 135.89 0)
+			(at 132.08 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4606,7 +4696,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 149.86 135.89 0)
+			(at 132.08 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4618,7 +4708,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-			(at 149.86 135.89 0)
+			(at 132.08 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4630,7 +4720,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Cui Devices"
-			(at 149.86 135.89 0)
+			(at 132.08 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5787,7 +5877,7 @@
 	)
 	(symbol
 		(lib_id "MJ-3536NG:MJ-3536NG")
-		(at 142.24 90.17 180)
+		(at 132.08 85.09 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5798,29 +5888,29 @@
 		(fields_autoplaced yes)
 		(uuid "5d5b37af-7aa4-4d75-9681-ba02fb0e6387")
 		(property "Reference" "J3"
-			(at 151.13 88.8999 0)
+			(at 138.43 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "MJ-3536NG"
-			(at 151.13 91.4399 0)
+			(at 138.43 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "MJ-3536NG:CUI_MJ-3536NG"
-			(at 125.73 -4.75 0)
+		(property "Footprint" "Connector_Audio:MJ3536NG_Tighter_Pads"
+			(at 115.57 -9.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5832,7 +5922,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/mj-3536ng.pdf"
-			(at 125.73 -104.75 0)
+			(at 115.57 -109.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5844,7 +5934,7 @@
 			)
 		)
 		(property "Description" "3.5 mm, Mono, Right Angle, Through Hole, Isolated Ground, 2 Conductors, 1 Internal Switch, Audio Jack Connector"
-			(at 142.24 90.17 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5855,7 +5945,7 @@
 			)
 		)
 		(property "Height" "10.2"
-			(at 125.73 -304.75 0)
+			(at 115.57 -309.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5867,7 +5957,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-MJ-3536NG"
-			(at 125.73 -404.75 0)
+			(at 115.57 -409.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,7 +5969,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/MJ-3536NG?qs=WyjlAZoYn52nE%2FwqTkWWPA%3D%3D"
-			(at 125.73 -504.75 0)
+			(at 115.57 -509.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5891,7 +5981,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 125.73 -604.75 0)
+			(at 115.57 -609.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5903,7 +5993,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MJ-3536NG"
-			(at 125.73 -704.75 0)
+			(at 115.57 -709.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5915,7 +6005,7 @@
 			)
 		)
 		(property "PARTREV" "1.03"
-			(at 142.24 90.17 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5927,7 +6017,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 142.24 90.17 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +6029,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-			(at 142.24 90.17 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5951,7 +6041,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Cui Devices"
-			(at 142.24 90.17 0)
+			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7456,7 +7546,7 @@
 	)
 	(symbol
 		(lib_id "MJ-3536NG:MJ-3536NG")
-		(at 140.97 60.96 180)
+		(at 133.35 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7467,29 +7557,29 @@
 		(fields_autoplaced yes)
 		(uuid "9c35348d-33e6-4be4-ab3e-2e46f92de3ee")
 		(property "Reference" "J2"
-			(at 149.86 59.6899 0)
+			(at 139.7 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "MJ-3536NG"
-			(at 149.86 62.2299 0)
+			(at 139.7 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "MJ-3536NG:CUI_MJ-3536NG"
-			(at 124.46 -33.96 0)
+		(property "Footprint" "Connector_Audio:MJ3536NG_Tighter_Pads"
+			(at 116.84 -35.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7501,7 +7591,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/mj-3536ng.pdf"
-			(at 124.46 -133.96 0)
+			(at 116.84 -135.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7513,7 +7603,7 @@
 			)
 		)
 		(property "Description" "3.5 mm, Mono, Right Angle, Through Hole, Isolated Ground, 2 Conductors, 1 Internal Switch, Audio Jack Connector"
-			(at 140.97 60.96 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7524,7 +7614,7 @@
 			)
 		)
 		(property "Height" "10.2"
-			(at 124.46 -333.96 0)
+			(at 116.84 -335.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7536,7 +7626,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-MJ-3536NG"
-			(at 124.46 -433.96 0)
+			(at 116.84 -435.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +7638,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/MJ-3536NG?qs=WyjlAZoYn52nE%2FwqTkWWPA%3D%3D"
-			(at 124.46 -533.96 0)
+			(at 116.84 -535.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7560,7 +7650,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 124.46 -633.96 0)
+			(at 116.84 -635.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7572,7 +7662,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MJ-3536NG"
-			(at 124.46 -733.96 0)
+			(at 116.84 -735.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7584,7 +7674,7 @@
 			)
 		)
 		(property "PARTREV" "1.03"
-			(at 140.97 60.96 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7596,7 +7686,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 140.97 60.96 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7698,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-			(at 140.97 60.96 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7620,7 +7710,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Cui Devices"
-			(at 140.97 60.96 0)
+			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8140,7 +8230,7 @@
 	)
 	(symbol
 		(lib_id "MJ-3536NG:MJ-3536NG")
-		(at 143.51 35.56 180)
+		(at 133.35 35.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8151,29 +8241,29 @@
 		(fields_autoplaced yes)
 		(uuid "cd26bea5-ba81-4e52-bb86-1cd5d628d70b")
 		(property "Reference" "J1"
-			(at 152.4 34.2899 0)
+			(at 139.7 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "MJ-3536NG"
-			(at 152.4 36.8299 0)
+			(at 139.7 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "MJ-3536NG:CUI_MJ-3536NG"
-			(at 127 -59.36 0)
+		(property "Footprint" "Connector_Audio:MJ3536NG_Tighter_Pads"
+			(at 116.84 -59.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8185,7 +8275,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/mj-3536ng.pdf"
-			(at 127 -159.36 0)
+			(at 116.84 -159.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8197,7 +8287,7 @@
 			)
 		)
 		(property "Description" "3.5 mm, Mono, Right Angle, Through Hole, Isolated Ground, 2 Conductors, 1 Internal Switch, Audio Jack Connector"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8208,7 +8298,7 @@
 			)
 		)
 		(property "Height" "10.2"
-			(at 127 -359.36 0)
+			(at 116.84 -359.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8220,7 +8310,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-MJ-3536NG"
-			(at 127 -459.36 0)
+			(at 116.84 -459.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8232,7 +8322,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/MJ-3536NG?qs=WyjlAZoYn52nE%2FwqTkWWPA%3D%3D"
-			(at 127 -559.36 0)
+			(at 116.84 -559.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8244,7 +8334,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 127 -659.36 0)
+			(at 116.84 -659.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8256,7 +8346,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MJ-3536NG"
-			(at 127 -759.36 0)
+			(at 116.84 -759.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,7 +8358,7 @@
 			)
 		)
 		(property "PARTREV" "1.03"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8280,7 +8370,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8292,7 +8382,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,7 +8394,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Cui Devices"
-			(at 143.51 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

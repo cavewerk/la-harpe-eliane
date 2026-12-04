@@ -30,3 +30,6 @@ _restore_backup_*/
 *.lck
 _autosave-*
 fp-info-cache
+
+# Reports written by the KiCad MCP server and kicad-cli checks
+kicad/**/output/
