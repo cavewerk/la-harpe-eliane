@@ -1,0 +1,105 @@
+{
+	"pattrstorage" : 	{
+		"name" : "cues",
+		"slots" : 		{
+			"2" : 			{
+				"id" : 2,
+				"name" : "keys",
+				"data" : 				{
+					"cue_delta_drone" : [ 0.0 ],
+					"cue_delta_envslow" : [ 0.0 ],
+					"cue_delta_envlength" : [ 0.543307086614174 ],
+					"cue_delta_gain" : [ 1.0 ],
+					"cue_delta_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_gamma_drone" : [ 0.0 ],
+					"cue_gamma_envslow" : [ 0.0 ],
+					"cue_gamma_envlength" : [ 0.543307086614174 ],
+					"cue_gamma_gain" : [ 1.0 ],
+					"cue_gamma_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_beta_drone" : [ 0.0 ],
+					"cue_beta_envslow" : [ 0.0 ],
+					"cue_beta_envlength" : [ 0.543307086614174 ],
+					"cue_beta_gain" : [ 1.0 ],
+					"cue_beta_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_alpha_drone" : [ 0.0 ],
+					"cue_alpha_envslow" : [ 0.0 ],
+					"cue_alpha_envlength" : [ 0.543307086614174 ],
+					"cue_alpha_gain" : [ 1.0 ],
+					"cue_alpha_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_soprano_drone" : [ 0.0 ],
+					"cue_soprano_envslow" : [ 0.0 ],
+					"cue_soprano_envlength" : [ 0.543307086614174 ],
+					"cue_soprano_gain" : [ 1.0 ],
+					"cue_soprano_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_alto_drone" : [ 0.0 ],
+					"cue_alto_envslow" : [ 0.0 ],
+					"cue_alto_envlength" : [ 0.543307086614174 ],
+					"cue_alto_gain" : [ 1.0 ],
+					"cue_alto_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_tenor_drone" : [ 0.0 ],
+					"cue_tenor_envslow" : [ 0.0 ],
+					"cue_tenor_envlength" : [ 0.543307086614174 ],
+					"cue_tenor_gain" : [ 1.0 ],
+					"cue_tenor_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ],
+					"cue_bass_drone" : [ 0.0 ],
+					"cue_bass_envslow" : [ 0.0 ],
+					"cue_bass_envlength" : [ 0.543307086614174 ],
+					"cue_bass_gain" : [ 1.0 ],
+					"cue_bass_amp" : [ 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0 ]
+				}
+
+			}
+,
+			"3" : 			{
+				"id" : 3,
+				"name" : "noCore",
+				"data" : 				{
+					"cue_delta_drone" : [ 0.0 ],
+					"cue_delta_envslow" : [ 0.0 ],
+					"cue_delta_envlength" : [ 0.543307086614174 ],
+					"cue_delta_gain" : [ 1.0 ],
+					"cue_delta_amp" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"cue_gamma_drone" : [ 1.0 ],
+					"cue_gamma_envslow" : [ 0.0 ],
+					"cue_gamma_envlength" : [ 0.543307086614174 ],
+					"cue_gamma_gain" : [ 1.0 ],
+					"cue_gamma_amp" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.438362792230422, 0.180298268410467 ],
+					"cue_beta_drone" : [ 1.0 ],
+					"cue_beta_envslow" : [ 0.0 ],
+					"cue_beta_envlength" : [ 0.543307086614174 ],
+					"cue_beta_gain" : [ 1.0 ],
+					"cue_beta_amp" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.49372648900555, 0.15, 0.0 ],
+					"cue_alpha_drone" : [ 1.0 ],
+					"cue_alpha_envslow" : [ 0.0 ],
+					"cue_alpha_envlength" : [ 0.543307086614174 ],
+					"cue_alpha_gain" : [ 1.0 ],
+					"cue_alpha_amp" : [ 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.54, 0.11 ],
+					"cue_soprano_drone" : [ 1.0 ],
+					"cue_soprano_envslow" : [ 0.0 ],
+					"cue_soprano_envlength" : [ 0.543307086614174 ],
+					"cue_soprano_gain" : [ 1.0 ],
+					"cue_soprano_amp" : [ 0.0, 0.35, 0.0, 0.28, 0.0, 0.0, 0.0, 0.0 ],
+					"cue_alto_drone" : [ 1.0 ],
+					"cue_alto_envslow" : [ 0.0 ],
+					"cue_alto_envlength" : [ 0.543307086614174 ],
+					"cue_alto_gain" : [ 1.0 ],
+					"cue_alto_amp" : [ 0.51, 0.07, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"cue_tenor_drone" : [ 1.0 ],
+					"cue_tenor_envslow" : [ 0.0 ],
+					"cue_tenor_envlength" : [ 0.543307086614174 ],
+					"cue_tenor_gain" : [ 1.0 ],
+					"cue_tenor_amp" : [ 0.0, 0.448577847788411, 0.16, 0.0, 0.0, 0.0, 0.0, 0.0 ],
+					"cue_bass_drone" : [ 1.0 ],
+					"cue_bass_envslow" : [ 0.0 ],
+					"cue_bass_envlength" : [ 0.543307086614174 ],
+					"cue_bass_gain" : [ 1.0 ],
+					"cue_bass_amp" : [ 0.0, 0.01, 0.0, 0.386749887466431, 0.27, 0.14, 0.0, 0.0 ]
+				}
+
+			}
+
+		}
+
+	}
+
+}

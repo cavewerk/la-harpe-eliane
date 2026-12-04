@@ -180,6 +180,32 @@ see `docs/adr/` for the reasoning behind any hard-to-reverse ones.
 - **jk.push family** — the vendored third-party Ableton Push abstraction
   library (by Jeff Kaiser, CC BY-NC-SA 4.0) this patch's entire hardware UI
   is built from. Treat as a dependency, not project code — see README.
+- **Snapshot** — the archival record of the whole instrument: every
+  stored value, tuning included (global tuning, microtuning, harmonic
+  multipliers, output channels, mic chain). Also the starting point for a
+  tuning: recall a snapshot, then fine-tune by hand before playing. Not
+  something to recall mid-performance, because it resets the tuning.
+  Settled 2026-12-04.
+- **Cue** — a performance state that leaves pitch alone. One cue sets,
+  for all eight voices at once: partial amplitudes, drone on/off, voice
+  gain, and the per-voice envelope (length and slow). It never touches
+  global tuning, microtuning or harmonic multipliers, so a performer can
+  tune first and then move between cues. On recall, amplitudes and voice
+  gain glide over a set time (default 20 ms); envelope and drone switch
+  at once. Fader banks are not updated by a recall: the next touch of a
+  fader jumps its partial to the fader's position. Settled 2026-12-04.
+  _Avoid_: preset (collides with older uses), scene (the Push scene
+  buttons select voices).
+- **Cue bank** — the one global set of 8 numbered cue slots, each with
+  an optional name, recalled in any order (not a sequence); the arrows
+  step to the previous or next filled slot. Shared by every piece; not
+  tied to a snapshot. **Lock** disables storing and deleting during a
+  show. See [ADR 0015](../docs/adr/0015-cues-in-pattrstorage.md).
+  Settled 2026-12-04.
+- **Voice gain** — a voice's overall level, after its partial
+  amplitudes; Push rotary 2 sets it for the selected voice. Part of a
+  cue. _Avoid_: master gain (sounds like the whole instrument, which is
+  **synth out**).
 
 ## Decisions
 

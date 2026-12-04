@@ -66,6 +66,10 @@
 			}
 		},
 		"code": {
+			"cues.js": {
+				"kind": "javascript",
+				"local": 1
+			},
 			"encoderamp.js": {
 				"kind": "javascript",
 				"local": 1

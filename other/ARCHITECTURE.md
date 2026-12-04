@@ -479,6 +479,14 @@ it is a `patcherargs` creation argument (see `MCHelper` above and
 [ADR 0006](../docs/adr/0006-mchelper-output-channel-as-creation-argument.md)),
 so a newly added voice is correct before any snapshot is recalled.
 
+**Naming, from 2026-12-04:** snapshots are the archival system and the
+starting point for a tuning; cues are for moving around during a
+performance ([ADR 0015](../docs/adr/0015-cues-in-pattrstorage.md)). New
+snapshots are named `<tuning>_<YYYYMMDD>[_<purpose>]`, where `<tuning>`
+is a short word, for example `rsr_20261211_show`. The `6-1-5-7` prefix is
+left over from the four-string scale tones; the seven existing snapshots
+keep their names.
+
 ## Max project auto-organize (why docs kept moving)
 
 `LivingStringProject.maxproj` is a Max **project** file, and it carried

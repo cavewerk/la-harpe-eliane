@@ -171,6 +171,16 @@ The patch items are:
 4. `[ ]` **Tune the mic chain in the room** — the high-pass, mono and
    limiter settings (Performance prep items 10–12) were set up without
    the venue. Check them at the tech rehearsal.
+5. `[~]` **Cue bank** — built 2026-12-04 and tested through the Max
+   MCP (store, recall, glide, arrows, Lock, naming, delete, backups);
+   still to try by hand and in rehearsal, and Push buttons to add.
+   8 global cue slots that set partial amplitudes,
+   voice gain, envelope and drone for all eight voices without touching
+   tuning, so the instrument can be tuned first and then moved between
+   cues. On-screen UI first (slots, ◀ ▶, Store, Lock, Glide ms); Push
+   buttons later. Designed 2026-12-04 in
+   [ADR 0015](../docs/adr/0015-cues-in-pattrstorage.md). Covers the
+   recall half of the Snapshot + interpolation item (short-term item 6).
 
 On hold for the show: higher amplitude bar resolution (Performance prep
 item 9).
@@ -350,7 +360,8 @@ need tuning with the mics in the room (Show prep item 4).
    harmonic 2's slot, etc., smoothly rather than jumping). Same
    "software first" sequencing as the snapshot system (now short-term —
    see above).
-3. `[ ]` **Preset system for pad rows** — switch between the current
+3. `[ ]` **Pad layouts** (formerly "Preset system for pad rows";
+   renamed 2026-12-04 so "preset" isn't confused with cues) — switch between the current
    4-row and a future 8-row pad layout, and assign a given row to a
    voice. The 8-row layout is no longer hypothetical — the 8-voice
    extension is complete (see Unscheduled, below) and all 64 pads are
