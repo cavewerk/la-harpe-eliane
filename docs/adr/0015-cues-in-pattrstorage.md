@@ -60,8 +60,10 @@ follows when the Push is back.
 
 ## How it's built (2026-12-04)
 
-- [`code/cues.js`](../../code/cues.js) drives a `pattrstorage cues
-  @greedy 2 @autorestore 0 @savemode 0` in the main patch and the cue
+- [`code/bank.js`](../../code/bank.js) (`js bank.js cues`; it was
+  `cues.js` until the tuning bank, [ADR 0016](0016-tuning-bank.md)) drives a `pattrstorage cues
+  @greedy 2 @subscribemode 1 @autorestore 0 @savemode 0` in the main
+  patch and the cue
   panel to the right of the soprano panel in presentation.
 - The clients are 40 `pattr` objects at the top level, one per value,
   named `cue_<voice>_<amp|gain|envlength|envslow|drone>` and bound with
@@ -81,7 +83,7 @@ follows when the Push is back.
 - The storage's replies reach the script through a `deferlow`. Without
   it, replies to the script's own requests (`getslotlist`,
   `getslotname`) were lost.
-- `cues.js` had to be added to `LivingStringProject.maxproj`; Max only
+- The script had to be added to `LivingStringProject.maxproj`; Max only
   finds scripts listed there.
 
 ## Consequences

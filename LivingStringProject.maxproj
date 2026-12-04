@@ -66,7 +66,7 @@
 			}
 		},
 		"code": {
-			"cues.js": {
+			"bank.js": {
 				"kind": "javascript",
 				"local": 1
 			},

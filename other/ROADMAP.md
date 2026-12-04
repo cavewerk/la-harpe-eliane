@@ -181,6 +181,15 @@ The patch items are:
    buttons later. Designed 2026-12-04 in
    [ADR 0015](../docs/adr/0015-cues-in-pattrstorage.md). Covers the
    recall half of the Snapshot + interpolation item (short-term item 6).
+6. `[~]` **Tuning bank** — 8 slots storing global tuning, microtuning
+   and multipliers only, under the cue panel; no Push. Built and tested
+   through the Max MCP 2026-12-04
+   ([ADR 0016](../docs/adr/0016-tuning-bank.md)).
+7. `[x]` **Microtuning dials at load** — on open, the 64 top-level
+   microtuning dials sat at 0 (= −3) until a snapshot was recalled, while
+   the voices started at centre, so a stored tuning or the first encoder
+   tick could pick up −3. Fixed 2026-12-04: the tuning bank sends 500
+   through them at load ([ADR 0016](../docs/adr/0016-tuning-bank.md)).
 
 On hold for the show: higher amplitude bar resolution (Performance prep
 item 9).

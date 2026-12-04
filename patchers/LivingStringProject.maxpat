@@ -10,9 +10,26 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ -105.0, 95.0, 843.0, 710.0 ],
+		"rect" : [ 33.0, 87.0, 843.0, 709.0 ],
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
+				"box" : 				{
+					"angle" : 270.0,
+					"bgcolor" : [ 0.796078431372549, 0.749019607843137, 0.686274509803922, 1 ],
+					"id" : "obj-tun-panel",
+					"maxclass" : "panel",
+					"mode" : 0,
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 1190.0, 38.0, 40.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1600.0, 454.0, 300.0, 419.0 ],
+					"proportion" : 0.5,
+					"varname" : "panel-tunings"
+				}
+
+			}
+, 			{
 				"box" : 				{
 					"id" : "obj-41",
 					"maxclass" : "newobj",
@@ -865,7 +882,7 @@
 
 					}
 ,
-					"varname" : "live.dial"
+					"varname" : "micro_bass_5"
 				}
 
 			}
@@ -921,7 +938,7 @@
 
 					}
 ,
-					"varname" : "live.dial[25]"
+					"varname" : "micro_soprano_8"
 				}
 
 			}
@@ -977,7 +994,7 @@
 
 					}
 ,
-					"varname" : "live.dial[13]"
+					"varname" : "micro_alto_8"
 				}
 
 			}
@@ -1033,7 +1050,7 @@
 
 					}
 ,
-					"varname" : "live.dial[14]"
+					"varname" : "micro_tenor_8"
 				}
 
 			}
@@ -1089,7 +1106,7 @@
 
 					}
 ,
-					"varname" : "live.dial[1]"
+					"varname" : "micro_bass_8"
 				}
 
 			}
@@ -1160,7 +1177,7 @@
 
 					}
 ,
-					"varname" : "live.dial[16]"
+					"varname" : "micro_soprano_7"
 				}
 
 			}
@@ -1216,7 +1233,7 @@
 
 					}
 ,
-					"varname" : "live.dial[18]"
+					"varname" : "micro_alto_7"
 				}
 
 			}
@@ -1272,7 +1289,7 @@
 
 					}
 ,
-					"varname" : "live.dial[19]"
+					"varname" : "micro_tenor_7"
 				}
 
 			}
@@ -1328,7 +1345,7 @@
 
 					}
 ,
-					"varname" : "live.dial[2]"
+					"varname" : "micro_bass_7"
 				}
 
 			}
@@ -1399,7 +1416,7 @@
 
 					}
 ,
-					"varname" : "live.dial[23]"
+					"varname" : "micro_soprano_6"
 				}
 
 			}
@@ -1455,7 +1472,7 @@
 
 					}
 ,
-					"varname" : "live.dial[24]"
+					"varname" : "micro_alto_6"
 				}
 
 			}
@@ -1511,7 +1528,7 @@
 
 					}
 ,
-					"varname" : "live.dial[26]"
+					"varname" : "micro_tenor_6"
 				}
 
 			}
@@ -1567,7 +1584,7 @@
 
 					}
 ,
-					"varname" : "live.dial[3]"
+					"varname" : "micro_bass_6"
 				}
 
 			}
@@ -1638,7 +1655,7 @@
 
 					}
 ,
-					"varname" : "live.dial[29]"
+					"varname" : "micro_soprano_5"
 				}
 
 			}
@@ -1694,7 +1711,7 @@
 
 					}
 ,
-					"varname" : "live.dial[32]"
+					"varname" : "micro_alto_5"
 				}
 
 			}
@@ -1750,7 +1767,7 @@
 
 					}
 ,
-					"varname" : "live.dial[34]"
+					"varname" : "micro_tenor_5"
 				}
 
 			}
@@ -1834,7 +1851,7 @@
 
 					}
 ,
-					"varname" : "live.dial[36]"
+					"varname" : "micro_soprano_4"
 				}
 
 			}
@@ -1890,7 +1907,7 @@
 
 					}
 ,
-					"varname" : "live.dial[37]"
+					"varname" : "micro_alto_4"
 				}
 
 			}
@@ -1946,7 +1963,7 @@
 
 					}
 ,
-					"varname" : "live.dial[40]"
+					"varname" : "micro_tenor_4"
 				}
 
 			}
@@ -2002,7 +2019,7 @@
 
 					}
 ,
-					"varname" : "live.dial[4]"
+					"varname" : "micro_bass_4"
 				}
 
 			}
@@ -2099,7 +2116,7 @@
 
 					}
 ,
-					"varname" : "live.dial[42]"
+					"varname" : "micro_soprano_3"
 				}
 
 			}
@@ -2155,7 +2172,7 @@
 
 					}
 ,
-					"varname" : "live.dial[44]"
+					"varname" : "micro_alto_3"
 				}
 
 			}
@@ -2211,7 +2228,7 @@
 
 					}
 ,
-					"varname" : "live.dial[45]"
+					"varname" : "micro_tenor_3"
 				}
 
 			}
@@ -2267,7 +2284,7 @@
 
 					}
 ,
-					"varname" : "live.dial[5]"
+					"varname" : "micro_bass_3"
 				}
 
 			}
@@ -2351,7 +2368,7 @@
 
 					}
 ,
-					"varname" : "live.dial[48]"
+					"varname" : "micro_soprano_2"
 				}
 
 			}
@@ -2407,7 +2424,7 @@
 
 					}
 ,
-					"varname" : "live.dial[49]"
+					"varname" : "micro_alto_2"
 				}
 
 			}
@@ -2463,7 +2480,7 @@
 
 					}
 ,
-					"varname" : "live.dial[50]"
+					"varname" : "micro_tenor_2"
 				}
 
 			}
@@ -2519,7 +2536,7 @@
 
 					}
 ,
-					"varname" : "live.dial[6]"
+					"varname" : "micro_bass_2"
 				}
 
 			}
@@ -2590,7 +2607,7 @@
 
 					}
 ,
-					"varname" : "live.dial[52]"
+					"varname" : "micro_soprano_1"
 				}
 
 			}
@@ -11651,7 +11668,7 @@
 
 					}
 ,
-					"varname" : "live.dial[53]"
+					"varname" : "micro_alto_1"
 				}
 
 			}
@@ -11707,7 +11724,7 @@
 
 					}
 ,
-					"varname" : "live.dial[54]"
+					"varname" : "micro_tenor_1"
 				}
 
 			}
@@ -11763,7 +11780,7 @@
 
 					}
 ,
-					"varname" : "live.dial[7]"
+					"varname" : "micro_bass_1"
 				}
 
 			}
@@ -11963,7 +11980,7 @@
 					"patching_rect" : [ 413.0, 298.0, 104.098357677459717, 186.065568447113037 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 399.999961853027344, 347.499966859817505, 385.129073202610016, 89.999991416931152 ],
-					"varname" : "obj-169",
+					"varname" : "helper_tenor",
 					"viewvisibility" : 1
 				}
 
@@ -12038,7 +12055,7 @@
 					"patching_rect" : [ 413.0, 578.0, 101.639341354370117, 180.327863693237305 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 801.249923586845398, 347.499966859817505, 385.129073202610016, 96.249990820884705 ],
-					"varname" : "obj-166",
+					"varname" : "helper_alto",
 					"viewvisibility" : 1
 				}
 
@@ -12138,7 +12155,7 @@
 					"patching_rect" : [ 413.0, 858.0, 103.278685569763184, 181.967207908630371 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 1199.999885559082031, 347.499966859817505, 385.129073202610016, 96.249990820884705 ],
-					"varname" : "obj-162[1]",
+					"varname" : "helper_soprano",
 					"viewvisibility" : 1
 				}
 
@@ -12188,7 +12205,7 @@
 					"patching_rect" : [ 414.639344215393066, 18.0, 106.557374000549316, 186.065568447113037 ],
 					"presentation" : 1,
 					"presentation_rect" : [ -1.24999988079071, 347.499966859817505, 385.129073202610016, 88.749991536140442 ],
-					"varname" : "obj-160[1]",
+					"varname" : "helper_bass",
 					"viewvisibility" : 1
 				}
 
@@ -13039,7 +13056,7 @@
 					"patching_rect" : [ 413.0, 1138.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 1198.749885678291321, 778.74992573261261, 385.129073202610016, 94.999990940093994 ],
-					"varname" : "obj-94[1]",
+					"varname" : "helper_alpha",
 					"viewvisibility" : 1
 				}
 
@@ -13155,7 +13172,7 @@
 					"patching_rect" : [ 413.0, 1418.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 801.249923586845398, 779.99992561340332, 385.129073202610016, 92.499991178512573 ],
-					"varname" : "obj-89[1]",
+					"varname" : "helper_beta",
 					"viewvisibility" : 1
 				}
 
@@ -13230,7 +13247,7 @@
 					"patching_rect" : [ 413.0, 1698.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 2.499999761581421, 779.99992561340332, 385.129073202610016, 89.999991416931152 ],
-					"varname" : "obj-86[1]",
+					"varname" : "helper_gamma",
 					"viewvisibility" : 1
 				}
 
@@ -13333,7 +13350,7 @@
 					"patching_rect" : [ 413.0, 1978.0, 106.599999999999994, 186.099999999999994 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 399.999961853027344, 777.499925851821899, 385.129073202610016, 93.749991059303284 ],
-					"varname" : "obj-82[2]",
+					"varname" : "helper_delta",
 					"viewvisibility" : 1
 				}
 
@@ -14102,7 +14119,7 @@
 
 					}
 ,
-					"varname" : "live.dial[8]"
+					"varname" : "micro_alpha_1"
 				}
 
 			}
@@ -14158,7 +14175,7 @@
 
 					}
 ,
-					"varname" : "dialB_3_beta"
+					"varname" : "micro_beta_1"
 				}
 
 			}
@@ -14214,7 +14231,7 @@
 
 					}
 ,
-					"varname" : "dialB_3_gamma"
+					"varname" : "micro_gamma_1"
 				}
 
 			}
@@ -14270,7 +14287,7 @@
 
 					}
 ,
-					"varname" : "dialB_3_delta"
+					"varname" : "micro_delta_1"
 				}
 
 			}
@@ -14326,7 +14343,7 @@
 
 					}
 ,
-					"varname" : "live.dial[9]"
+					"varname" : "micro_alpha_2"
 				}
 
 			}
@@ -14382,7 +14399,7 @@
 
 					}
 ,
-					"varname" : "dialB_4_beta"
+					"varname" : "micro_beta_2"
 				}
 
 			}
@@ -14438,7 +14455,7 @@
 
 					}
 ,
-					"varname" : "dialB_4_gamma"
+					"varname" : "micro_gamma_2"
 				}
 
 			}
@@ -14494,7 +14511,7 @@
 
 					}
 ,
-					"varname" : "dialB_4_delta"
+					"varname" : "micro_delta_2"
 				}
 
 			}
@@ -14550,7 +14567,7 @@
 
 					}
 ,
-					"varname" : "live.dial[10]"
+					"varname" : "micro_alpha_3"
 				}
 
 			}
@@ -14606,7 +14623,7 @@
 
 					}
 ,
-					"varname" : "dialB_5_beta"
+					"varname" : "micro_beta_3"
 				}
 
 			}
@@ -14662,7 +14679,7 @@
 
 					}
 ,
-					"varname" : "dialB_5_gamma"
+					"varname" : "micro_gamma_3"
 				}
 
 			}
@@ -14718,7 +14735,7 @@
 
 					}
 ,
-					"varname" : "dialB_5_delta"
+					"varname" : "micro_delta_3"
 				}
 
 			}
@@ -14774,7 +14791,7 @@
 
 					}
 ,
-					"varname" : "live.dial[11]"
+					"varname" : "micro_alpha_4"
 				}
 
 			}
@@ -14830,7 +14847,7 @@
 
 					}
 ,
-					"varname" : "dialB_6_beta"
+					"varname" : "micro_beta_4"
 				}
 
 			}
@@ -14886,7 +14903,7 @@
 
 					}
 ,
-					"varname" : "dialB_6_gamma"
+					"varname" : "micro_gamma_4"
 				}
 
 			}
@@ -14942,7 +14959,7 @@
 
 					}
 ,
-					"varname" : "dialB_6_delta"
+					"varname" : "micro_delta_4"
 				}
 
 			}
@@ -14998,7 +15015,7 @@
 
 					}
 ,
-					"varname" : "live.dial[12]"
+					"varname" : "micro_alpha_5"
 				}
 
 			}
@@ -15054,7 +15071,7 @@
 
 					}
 ,
-					"varname" : "dialB_7_beta"
+					"varname" : "micro_beta_5"
 				}
 
 			}
@@ -15110,7 +15127,7 @@
 
 					}
 ,
-					"varname" : "dialB_7_gamma"
+					"varname" : "micro_gamma_5"
 				}
 
 			}
@@ -15166,7 +15183,7 @@
 
 					}
 ,
-					"varname" : "dialB_7_delta"
+					"varname" : "micro_delta_5"
 				}
 
 			}
@@ -15222,7 +15239,7 @@
 
 					}
 ,
-					"varname" : "live.dial[15]"
+					"varname" : "micro_alpha_6"
 				}
 
 			}
@@ -15278,7 +15295,7 @@
 
 					}
 ,
-					"varname" : "dialB_8_beta"
+					"varname" : "micro_beta_6"
 				}
 
 			}
@@ -15334,7 +15351,7 @@
 
 					}
 ,
-					"varname" : "dialB_8_gamma"
+					"varname" : "micro_gamma_6"
 				}
 
 			}
@@ -15390,7 +15407,7 @@
 
 					}
 ,
-					"varname" : "dialB_8_delta"
+					"varname" : "micro_delta_6"
 				}
 
 			}
@@ -15446,7 +15463,7 @@
 
 					}
 ,
-					"varname" : "live.dial[17]"
+					"varname" : "micro_alpha_7"
 				}
 
 			}
@@ -15502,7 +15519,7 @@
 
 					}
 ,
-					"varname" : "dialB_9_beta"
+					"varname" : "micro_beta_7"
 				}
 
 			}
@@ -15558,7 +15575,7 @@
 
 					}
 ,
-					"varname" : "dialB_9_gamma"
+					"varname" : "micro_gamma_7"
 				}
 
 			}
@@ -15614,7 +15631,7 @@
 
 					}
 ,
-					"varname" : "dialB_9_delta"
+					"varname" : "micro_delta_7"
 				}
 
 			}
@@ -15670,7 +15687,7 @@
 
 					}
 ,
-					"varname" : "live.dial[20]"
+					"varname" : "micro_alpha_8"
 				}
 
 			}
@@ -15726,7 +15743,7 @@
 
 					}
 ,
-					"varname" : "dialB_10_beta"
+					"varname" : "micro_beta_8"
 				}
 
 			}
@@ -15782,7 +15799,7 @@
 
 					}
 ,
-					"varname" : "dialB_10_gamma"
+					"varname" : "micro_gamma_8"
 				}
 
 			}
@@ -15838,7 +15855,7 @@
 
 					}
 ,
-					"varname" : "dialB_10_delta"
+					"varname" : "micro_delta_8"
 				}
 
 			}
@@ -19392,11 +19409,11 @@
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 3400.0, 360.0, 160.0, 22.0 ],
 					"saved_object_attributes" : 					{
-						"filename" : "cues.js",
+						"filename" : "bank.js",
 						"parameter_enable" : 0
 					}
 ,
-					"text" : "js cues.js",
+					"text" : "js bank.js cues",
 					"varname" : "cues_js"
 				}
 
@@ -19404,38 +19421,11 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-cue-4",
-					"interp" : 					{
-						"cue_delta_drone" : [ 2, 0.0 ],
-						"cue_delta_envslow" : [ 2, 0.0 ],
-						"cue_delta_envlength" : [ 2, 0.0 ],
-						"cue_gamma_drone" : [ 2, 0.0 ],
-						"cue_gamma_envslow" : [ 2, 0.0 ],
-						"cue_gamma_envlength" : [ 2, 0.0 ],
-						"cue_beta_drone" : [ 2, 0.0 ],
-						"cue_beta_envslow" : [ 2, 0.0 ],
-						"cue_beta_envlength" : [ 2, 0.0 ],
-						"cue_alpha_drone" : [ 2, 0.0 ],
-						"cue_alpha_envslow" : [ 2, 0.0 ],
-						"cue_alpha_envlength" : [ 2, 0.0 ],
-						"cue_soprano_drone" : [ 2, 0.0 ],
-						"cue_soprano_envslow" : [ 2, 0.0 ],
-						"cue_soprano_envlength" : [ 2, 0.0 ],
-						"cue_alto_drone" : [ 2, 0.0 ],
-						"cue_alto_envslow" : [ 2, 0.0 ],
-						"cue_alto_envlength" : [ 2, 0.0 ],
-						"cue_tenor_drone" : [ 2, 0.0 ],
-						"cue_tenor_envslow" : [ 2, 0.0 ],
-						"cue_tenor_envlength" : [ 2, 0.0 ],
-						"cue_bass_drone" : [ 2, 0.0 ],
-						"cue_bass_envslow" : [ 2, 0.0 ],
-						"cue_bass_envlength" : [ 2, 0.0 ]
-					}
-,
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 3400.0, 430.0, 380.0, 22.0 ],
+					"patching_rect" : [ 3400.0, 430.0, 437.0, 22.0 ],
 					"saved_object_attributes" : 					{
 						"client_rect" : [ 100, 100, 500, 600 ],
 						"parameter_enable" : 0,
@@ -19443,7 +19433,8 @@
 						"storage_rect" : [ 200, 200, 800, 500 ]
 					}
 ,
-					"text" : "pattrstorage cues @greedy 2 @autorestore 0 @savemode 0",
+					"subscribe" : [ "cue_beta_envlength", "cue_soprano_envslow", "cue_bass_drone", "cue_tenor_drone", "cue_delta_envslow", "cue_beta_drone", "cue_alpha_envlength", "cue_alto_amp", "cue_delta_gain", "cue_alto_envslow", "cue_alpha_amp", "cue_gamma_amp", "cue_tenor_gain", "cue_soprano_gain", "cue_gamma_envslow", "cue_beta_gain", "cue_alpha_drone", "cue_soprano_envlength", "cue_bass_envslow", "cue_tenor_envslow", "cue_delta_envlength", "cue_beta_envslow", "cue_delta_amp", "cue_soprano_drone", "cue_alto_envlength", "cue_bass_amp", "cue_tenor_amp", "cue_soprano_amp", "cue_delta_drone", "cue_beta_amp", "cue_gamma_envlength", "cue_alpha_envslow", "cue_bass_gain", "cue_alto_drone", "cue_alto_gain", "cue_bass_envlength", "cue_tenor_envlength", "cue_alpha_gain", "cue_gamma_gain", "cue_gamma_drone" ],
+					"text" : "pattrstorage cues @greedy 2 @subscribemode 1 @autorestore 0 @savemode 0",
 					"varname" : "cues"
 				}
 
@@ -20015,7 +20006,6 @@
 					"patching_rect" : [ 3400.0, 300.0, 200.0, 24.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 1610.0, 363.0, 190.0, 26.0 ],
-					"text" : "noCore",
 					"varname" : "cue_name"
 				}
 
@@ -20607,7 +20597,7 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "" ],
 					"patching_rect" : [ 4600.0, 920.0, 290.0, 22.0 ],
-					"restore" : [ 1.0 ],
+					"restore" : [ 0.0 ],
 					"saved_object_attributes" : 					{
 						"parameter_enable" : 0,
 						"parameter_mappable" : 0
@@ -20930,6 +20920,3364 @@
 					"patching_rect" : [ 3600.0, 395.0, 69.0, 22.0 ],
 					"text" : "deferlow",
 					"varname" : "cues_defer"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontsize" : 12.0,
+					"id" : "obj-tun-1",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 1220.0, 658.0, 20.0 ],
+					"text" : "Tuning bank (ADR 0016): global tuning, microtuning, harmonic multipliers; nothing else. Store/Delete arm, then click a slot."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Helvetica",
+					"fontsize" : 30.0,
+					"id" : "obj-tun-2",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 4020.0, 1220.0, 120.0, 36.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 463.0, 140.0, 36.0 ],
+					"text" : "tunings",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-3",
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 1510.0, 160.0, 22.0 ],
+					"saved_object_attributes" : 					{
+						"filename" : "bank.js",
+						"parameter_enable" : 0
+					}
+,
+					"text" : "js bank.js tunings",
+					"varname" : "tunings_js"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-4",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3400.0, 1580.0, 451.0, 22.0 ],
+					"saved_object_attributes" : 					{
+						"client_rect" : [ 100, 100, 500, 600 ],
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0,
+						"storage_rect" : [ 200, 200, 800, 500 ]
+					}
+,
+					"subscribe" : [ "tune_bass_micro3", "tune_tenor_mult6", "tune_alpha_mult7", "tune_soprano_micro6", "tune_alpha_micro8", "tune_delta_mult4", "tune_alto_mult7", "tune_beta_mult8", "tune_delta_micro4", "tune_alto_micro8", "tune_gamma_micro6", "tune_soprano_mult3", "tune_bass_micro8", "tune_tenor_micro1", "tune_beta_micro2", "tune_tenor_mult3", "tune_alpha_mult4", "tune_gamma_mult8", "tune_soprano_micro2", "tune_alpha_micro4", "tune_delta_mult1", "tune_alto_mult4", "tune_beta_mult5", "tune_alto_micro4", "tune_bass_mult4", "tune_tenor_micro6", "tune_beta_micro7", "tune_bass_micro4", "tune_bass_mult7", "tune_soprano_mult8", "tune_soprano_micro7", "tune_alpha_mult1", "tune_gamma_mult5", "tune_tenor_mult8", "tune_beta_global", "tune_delta_micro5", "tune_alto_mult1", "tune_beta_mult2", "tune_delta_mult6", "tune_soprano_global", "tune_gamma_micro1", "tune_gamma_micro7", "tune_bass_mult1", "tune_tenor_micro2", "tune_beta_micro3", "tune_soprano_mult5", "tune_soprano_micro3", "tune_alpha_micro5", "tune_gamma_mult2", "tune_tenor_mult5", "tune_alpha_mult6", "tune_delta_micro1", "tune_alto_micro5", "tune_delta_mult3", "tune_alto_mult6", "tune_beta_mult7", "tune_tenor_micro7", "tune_beta_micro8", "tune_bass_micro5", "tune_bass_mult6", "tune_soprano_mult2", "tune_soprano_micro8", "tune_tenor_global", "tune_alpha_micro1", "tune_delta_micro6", "tune_tenor_mult2", "tune_alpha_mult3", "tune_gamma_mult7", "tune_alto_micro1", "tune_gamma_micro2", "tune_gamma_micro8", "tune_alto_mult3", "tune_beta_mult4", "tune_delta_mult8", "tune_tenor_micro3", "tune_beta_micro4", "tune_bass_micro1", "tune_bass_mult3", "tune_soprano_micro4", "tune_alpha_micro6", "tune_soprano_mult7", "tune_delta_micro2", "tune_alto_micro6", "tune_gamma_mult4", "tune_tenor_mult7", "tune_alpha_mult8", "tune_gamma_micro4", "tune_tenor_micro8", "tune_beta_mult1", "tune_delta_mult5", "tune_bass_micro6", "tune_alto_mult8", "tune_gamma_global", "tune_soprano_mult1", "tune_alpha_micro2", "tune_delta_micro7", "tune_soprano_mult4", "tune_alto_micro2", "tune_gamma_mult1", "tune_gamma_micro3", "tune_tenor_mult4", "tune_alpha_mult5", "tune_delta_global", "tune_tenor_micro4", "tune_beta_micro5", "tune_delta_mult2", "tune_bass_micro2", "tune_alto_mult5", "tune_beta_mult6", "tune_soprano_micro5", "tune_alpha_micro7", "tune_delta_micro3", "tune_bass_mult5", "tune_alto_micro7", "tune_bass_mult8", "tune_alpha_global", "tune_gamma_micro5", "tune_tenor_mult1", "tune_alpha_mult2", "tune_gamma_mult6", "tune_bass_micro7", "tune_alto_global", "tune_beta_micro1", "tune_alto_mult2", "tune_beta_mult3", "tune_delta_mult7", "tune_soprano_micro1", "tune_alpha_micro3", "tune_delta_micro8", "tune_bass_global", "tune_bass_mult2", "tune_alto_micro3", "tune_soprano_mult6", "tune_tenor_micro5", "tune_beta_micro6", "tune_gamma_mult3" ],
+					"text" : "pattrstorage tunings @greedy 2 @subscribemode 1 @autorestore 0 @savemode 0",
+					"varname" : "tunings"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-5",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3400.0, 1610.0, 60.0, 22.0 ],
+					"text" : "deferlow",
+					"varname" : "tunings_defer"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-6",
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "bang" ],
+					"patching_rect" : [ 3840.0, 1580.0, 60.0, 22.0 ],
+					"text" : "line 0. 5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-7",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 3800.0, 1450.0, 60.0, 22.0 ],
+					"text" : "loadbang"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-8",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3800.0, 1475.0, 60.0, 22.0 ],
+					"text" : "deferlow"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-9",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3870.0, 1475.0, 35.0, 22.0 ],
+					"text" : "init"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-10",
+					"maxclass" : "newobj",
+					"numinlets" : 13,
+					"numoutlets" : 13,
+					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "", "" ],
+					"patching_rect" : [ 3400.0, 1650.0, 520.0, 22.0 ],
+					"text" : "route s1 s2 s3 s4 s5 s6 s7 s8 store delete name status"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-11",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3400.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 511.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "1  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "1  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-12",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3400.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-13",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3470.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 569.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "2  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "2  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-14",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3470.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-15",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3540.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 627.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "3  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "3  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-16",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3540.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-17",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3610.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 685.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "4  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "4  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-18",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3610.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-19",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3680.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1752.0, 511.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "5  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "5  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-20",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3680.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-21",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3750.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1752.0, 569.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "6  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "6  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-22",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3750.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-23",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3820.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1752.0, 627.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "7  -",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "7  -",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-24",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3820.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-25",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3890.0, 1720.0, 64.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1752.0, 685.0, 136.0, 50.0 ],
+					"rounded" : 4.0,
+					"text" : "8  tuning 8",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "8  tuning 8",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_slot8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-26",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3890.0, 1770.0, 85.0, 22.0 ],
+					"text" : "prepend slot 8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 20.0,
+					"id" : "obj-tun-27",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3400.0, 1350.0, 40.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 747.0, 64.0, 40.0 ],
+					"rounded" : 4.0,
+					"text" : "◀",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "◀",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_prev"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 20.0,
+					"id" : "obj-tun-28",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3450.0, 1350.0, 40.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1680.0, 747.0, 64.0, 40.0 ],
+					"rounded" : 4.0,
+					"text" : "▶",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "▶",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_next"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-29",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3400.0, 1390.0, 35.0, 22.0 ],
+					"text" : "prev"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-30",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3450.0, 1390.0, 35.0, 22.0 ],
+					"text" : "next"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-31",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3500.0, 1350.0, 60.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1752.0, 747.0, 66.0, 40.0 ],
+					"rounded" : 4.0,
+					"text" : "store",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "store…",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_store"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-32",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3570.0, 1350.0, 60.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1824.0, 747.0, 66.0, 40.0 ],
+					"rounded" : 4.0,
+					"text" : "delete",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "delete…",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_delete"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-33",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3500.0, 1390.0, 85.0, 22.0 ],
+					"text" : "prepend store"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-34",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3590.0, 1390.0, 96.0, 22.0 ],
+					"text" : "prepend remove"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.93, 0.91, 0.87, 1.0 ],
+					"bgoncolor" : [ 0.55, 0.75, 0.85, 1.0 ],
+					"fontname" : "Helvetica",
+					"fontsize" : 16.0,
+					"id" : "obj-tun-35",
+					"maxclass" : "textbutton",
+					"mode" : 1,
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3640.0, 1350.0, 60.0, 26.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1800.0, 467.0, 90.0, 32.0 ],
+					"rounded" : 4.0,
+					"text" : "lock",
+					"textcolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"texton" : "locked",
+					"textoncolor" : [ 0.05, 0.05, 0.05, 1.0 ],
+					"usebgoncolor" : 1,
+					"varname" : "tune_lock"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-36",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3700.0, 1390.0, 80.0, 22.0 ],
+					"text" : "prepend lock"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Helvetica",
+					"fontsize" : 14.0,
+					"id" : "obj-tun-37",
+					"keymode" : 1,
+					"lines" : 1,
+					"maxclass" : "textedit",
+					"numinlets" : 1,
+					"numoutlets" : 4,
+					"outlettype" : [ "", "int", "", "" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3400.0, 1450.0, 200.0, 24.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 795.0, 190.0, 26.0 ],
+					"varname" : "tune_name"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-38",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3400.0, 1480.0, 86.0, 22.0 ],
+					"text" : "prepend name"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Helvetica",
+					"fontsize" : 14.0,
+					"id" : "obj-tun-39",
+					"maxclass" : "number",
+					"minimum" : 0,
+					"numinlets" : 1,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "bang" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 3620.0, 1450.0, 50.0, 22.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1806.0, 795.0, 46.0, 22.0 ],
+					"varname" : "tune_glide"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-40",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3620.0, 1420.0, 75.0, 22.0 ],
+					"text" : "loadmess 0"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-41",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 3620.0, 1480.0, 85.0, 22.0 ],
+					"text" : "prepend glide"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontsize" : 14.0,
+					"id" : "obj-tun-42",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3680.0, 1450.0, 50.0, 22.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1854.0, 798.0, 40.0, 22.0 ],
+					"text" : "ms"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontsize" : 12.0,
+					"id" : "obj-tun-43",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3700.0, 1480.0, 120.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 773.0, 190.0, 20.0 ],
+					"text" : "name (enter to set)"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontsize" : 12.0,
+					"id" : "obj-tun-44",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3740.0, 1450.0, 60.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1806.0, 773.0, 80.0, 20.0 ],
+					"text" : "glide"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Helvetica",
+					"fontsize" : 13.0,
+					"id" : "obj-tun-45",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 1690.0, 300.0, 19.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1610.0, 827.0, 280.0, 19.0 ],
+					"text" : "undefined, saved",
+					"varname" : "tune_status"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-46",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 3400.0, 1850.0, 700.0, 20.0 ],
+					"text" : "Tuning clients: each pattr is bound to one control; pattrstorage tunings subscribes to these only."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-47",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 1880.0, 306.0, 22.0 ],
+					"restore" : [ 77.072387453566208 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_global @bindto helper_bass::globalfreq",
+					"varname" : "tune_bass_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-48",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 485.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro1 @bindto micro_bass_1",
+					"varname" : "tune_bass_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-49",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 559.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro2 @bindto micro_bass_2",
+					"varname" : "tune_bass_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-50",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 498.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro3 @bindto micro_bass_3",
+					"varname" : "tune_bass_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-51",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 534.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro4 @bindto micro_bass_4",
+					"varname" : "tune_bass_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-52",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 532.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro5 @bindto micro_bass_5",
+					"varname" : "tune_bass_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-53",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 677.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro6 @bindto micro_bass_6",
+					"varname" : "tune_bass_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-54",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 515.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro7 @bindto micro_bass_7",
+					"varname" : "tune_bass_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-55",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 1880.0, 260.0, 22.0 ],
+					"restore" : [ 699.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_micro8 @bindto micro_bass_8",
+					"varname" : "tune_bass_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-56",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult1 @bindto mod_bass::mult1",
+					"varname" : "tune_bass_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-57",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult2 @bindto mod_bass::mult2",
+					"varname" : "tune_bass_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-58",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult3 @bindto mod_bass::mult3",
+					"varname" : "tune_bass_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-59",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 4.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult4 @bindto mod_bass::mult4",
+					"varname" : "tune_bass_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-60",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 4.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult5 @bindto mod_bass::mult5",
+					"varname" : "tune_bass_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-61",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 8.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult6 @bindto mod_bass::mult6",
+					"varname" : "tune_bass_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-62",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 8.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult7 @bindto mod_bass::mult7",
+					"varname" : "tune_bass_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-63",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 1880.0, 270.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_bass_mult8 @bindto mod_bass::mult8",
+					"varname" : "tune_bass_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-64",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 1910.0, 310.0, 22.0 ],
+					"restore" : [ 92.603400532734767 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_global @bindto helper_tenor::globalfreq",
+					"varname" : "tune_tenor_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-65",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro1 @bindto micro_tenor_1",
+					"varname" : "tune_tenor_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-66",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 523.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro2 @bindto micro_tenor_2",
+					"varname" : "tune_tenor_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-67",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 522.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro3 @bindto micro_tenor_3",
+					"varname" : "tune_tenor_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-68",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 531.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro4 @bindto micro_tenor_4",
+					"varname" : "tune_tenor_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-69",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 605.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro5 @bindto micro_tenor_5",
+					"varname" : "tune_tenor_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-70",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 616.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro6 @bindto micro_tenor_6",
+					"varname" : "tune_tenor_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-71",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 645.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro7 @bindto micro_tenor_7",
+					"varname" : "tune_tenor_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-72",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 1910.0, 264.0, 22.0 ],
+					"restore" : [ 649.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_micro8 @bindto micro_tenor_8",
+					"varname" : "tune_tenor_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-73",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult1 @bindto mod_tenor::mult1",
+					"varname" : "tune_tenor_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-74",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult2 @bindto mod_tenor::mult2",
+					"varname" : "tune_tenor_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-75",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult3 @bindto mod_tenor::mult3",
+					"varname" : "tune_tenor_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-76",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult4 @bindto mod_tenor::mult4",
+					"varname" : "tune_tenor_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-77",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 10.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult5 @bindto mod_tenor::mult5",
+					"varname" : "tune_tenor_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-78",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 7.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult6 @bindto mod_tenor::mult6",
+					"varname" : "tune_tenor_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-79",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult7 @bindto mod_tenor::mult7",
+					"varname" : "tune_tenor_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-80",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 1910.0, 274.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_tenor_mult8 @bindto mod_tenor::mult8",
+					"varname" : "tune_tenor_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-81",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 1940.0, 294.0, 22.0 ],
+					"restore" : [ 138.284233243033441 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_global @bindto helper_alto::globalfreq",
+					"varname" : "tune_alto_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-82",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro1 @bindto micro_alto_1",
+					"varname" : "tune_alto_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-83",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 506.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro2 @bindto micro_alto_2",
+					"varname" : "tune_alto_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-84",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 504.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro3 @bindto micro_alto_3",
+					"varname" : "tune_alto_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-85",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro4 @bindto micro_alto_4",
+					"varname" : "tune_alto_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-86",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 512.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro5 @bindto micro_alto_5",
+					"varname" : "tune_alto_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-87",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 486.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro6 @bindto micro_alto_6",
+					"varname" : "tune_alto_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-88",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro7 @bindto micro_alto_7",
+					"varname" : "tune_alto_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-89",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 1940.0, 248.0, 22.0 ],
+					"restore" : [ 485.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_micro8 @bindto micro_alto_8",
+					"varname" : "tune_alto_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-90",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult1 @bindto mod_alto::mult1",
+					"varname" : "tune_alto_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-91",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult2 @bindto mod_alto::mult2",
+					"varname" : "tune_alto_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-92",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult3 @bindto mod_alto::mult3",
+					"varname" : "tune_alto_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-93",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult4 @bindto mod_alto::mult4",
+					"varname" : "tune_alto_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-94",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult5 @bindto mod_alto::mult5",
+					"varname" : "tune_alto_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-95",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 8.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult6 @bindto mod_alto::mult6",
+					"varname" : "tune_alto_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-96",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult7 @bindto mod_alto::mult7",
+					"varname" : "tune_alto_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-97",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 1940.0, 258.0, 22.0 ],
+					"restore" : [ 10.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alto_mult8 @bindto mod_alto::mult8",
+					"varname" : "tune_alto_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-98",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 1970.0, 342.0, 22.0 ],
+					"restore" : [ 174.486831938049193 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_global @bindto helper_soprano::globalfreq",
+					"varname" : "tune_soprano_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-99",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 507.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro1 @bindto micro_soprano_1",
+					"varname" : "tune_soprano_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-100",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro2 @bindto micro_soprano_2",
+					"varname" : "tune_soprano_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-101",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 509.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro3 @bindto micro_soprano_3",
+					"varname" : "tune_soprano_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-102",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 498.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro4 @bindto micro_soprano_4",
+					"varname" : "tune_soprano_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-103",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 503.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro5 @bindto micro_soprano_5",
+					"varname" : "tune_soprano_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-104",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 509.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro6 @bindto micro_soprano_6",
+					"varname" : "tune_soprano_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-105",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro7 @bindto micro_soprano_7",
+					"varname" : "tune_soprano_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-106",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 1970.0, 296.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_micro8 @bindto micro_soprano_8",
+					"varname" : "tune_soprano_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-107",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 8.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult1 @bindto mod_soprano::mult1",
+					"varname" : "tune_soprano_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-108",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult2 @bindto mod_soprano::mult2",
+					"varname" : "tune_soprano_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-109",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult3 @bindto mod_soprano::mult3",
+					"varname" : "tune_soprano_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-110",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 4.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult4 @bindto mod_soprano::mult4",
+					"varname" : "tune_soprano_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-111",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult5 @bindto mod_soprano::mult5",
+					"varname" : "tune_soprano_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-112",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult6 @bindto mod_soprano::mult6",
+					"varname" : "tune_soprano_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-113",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult7 @bindto mod_soprano::mult7",
+					"varname" : "tune_soprano_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-114",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 1970.0, 306.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_soprano_mult8 @bindto mod_soprano::mult8",
+					"varname" : "tune_soprano_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-115",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 2000.0, 314.0, 22.0 ],
+					"restore" : [ 61.917744334542519 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_global @bindto helper_alpha::globalfreq",
+					"varname" : "tune_alpha_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-116",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro1 @bindto micro_alpha_1",
+					"varname" : "tune_alpha_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-117",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 581.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro2 @bindto micro_alpha_2",
+					"varname" : "tune_alpha_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-118",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 488.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro3 @bindto micro_alpha_3",
+					"varname" : "tune_alpha_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-119",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 503.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro4 @bindto micro_alpha_4",
+					"varname" : "tune_alpha_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-120",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 646.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro5 @bindto micro_alpha_5",
+					"varname" : "tune_alpha_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-121",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 669.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro6 @bindto micro_alpha_6",
+					"varname" : "tune_alpha_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-122",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 505.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro7 @bindto micro_alpha_7",
+					"varname" : "tune_alpha_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-123",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 2000.0, 268.0, 22.0 ],
+					"restore" : [ 565.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_micro8 @bindto micro_alpha_8",
+					"varname" : "tune_alpha_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-124",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult1 @bindto mod_alpha::mult1",
+					"varname" : "tune_alpha_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-125",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 8.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult2 @bindto mod_alpha::mult2",
+					"varname" : "tune_alpha_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-126",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult3 @bindto mod_alpha::mult3",
+					"varname" : "tune_alpha_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-127",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult4 @bindto mod_alpha::mult4",
+					"varname" : "tune_alpha_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-128",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult5 @bindto mod_alpha::mult5",
+					"varname" : "tune_alpha_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-129",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 10.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult6 @bindto mod_alpha::mult6",
+					"varname" : "tune_alpha_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-130",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult7 @bindto mod_alpha::mult7",
+					"varname" : "tune_alpha_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-131",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 2000.0, 278.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_alpha_mult8 @bindto mod_alpha::mult8",
+					"varname" : "tune_alpha_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-132",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 2030.0, 302.0, 22.0 ],
+					"restore" : [ 51.960194502580038 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_global @bindto helper_beta::globalfreq",
+					"varname" : "tune_beta_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-133",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 499.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro1 @bindto micro_beta_1",
+					"varname" : "tune_beta_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-134",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 502.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro2 @bindto micro_beta_2",
+					"varname" : "tune_beta_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-135",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 504.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro3 @bindto micro_beta_3",
+					"varname" : "tune_beta_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-136",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 567.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro4 @bindto micro_beta_4",
+					"varname" : "tune_beta_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-137",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 647.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro5 @bindto micro_beta_5",
+					"varname" : "tune_beta_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-138",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 516.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro6 @bindto micro_beta_6",
+					"varname" : "tune_beta_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-139",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 520.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro7 @bindto micro_beta_7",
+					"varname" : "tune_beta_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-140",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 2030.0, 256.0, 22.0 ],
+					"restore" : [ 833.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_micro8 @bindto micro_beta_8",
+					"varname" : "tune_beta_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-141",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult1 @bindto mod_beta::mult1",
+					"varname" : "tune_beta_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-142",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult2 @bindto mod_beta::mult2",
+					"varname" : "tune_beta_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-143",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult3 @bindto mod_beta::mult3",
+					"varname" : "tune_beta_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-144",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult4 @bindto mod_beta::mult4",
+					"varname" : "tune_beta_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-145",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult5 @bindto mod_beta::mult5",
+					"varname" : "tune_beta_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-146",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult6 @bindto mod_beta::mult6",
+					"varname" : "tune_beta_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-147",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult7 @bindto mod_beta::mult7",
+					"varname" : "tune_beta_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-148",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 2030.0, 266.0, 22.0 ],
+					"restore" : [ 12.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_beta_mult8 @bindto mod_beta::mult8",
+					"varname" : "tune_beta_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-149",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 2060.0, 336.0, 22.0 ],
+					"restore" : [ 46.109304047778579 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_global @bindto helper_gamma::globalfreq",
+					"varname" : "tune_gamma_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-150",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 505.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro1 @bindto micro_gamma_1",
+					"varname" : "tune_gamma_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-151",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 528.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro2 @bindto micro_gamma_2",
+					"varname" : "tune_gamma_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-152",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 620.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro3 @bindto micro_gamma_3",
+					"varname" : "tune_gamma_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-153",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 514.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro4 @bindto micro_gamma_4",
+					"varname" : "tune_gamma_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-154",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 679.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro5 @bindto micro_gamma_5",
+					"varname" : "tune_gamma_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-155",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 684.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro6 @bindto micro_gamma_6",
+					"varname" : "tune_gamma_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-156",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 501.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro7 @bindto micro_gamma_7",
+					"varname" : "tune_gamma_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-157",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 2060.0, 289.0, 22.0 ],
+					"restore" : [ 506.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_micro8 @bindto micro_gamma_8",
+					"varname" : "tune_gamma_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-158",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 1.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult1 @bindto mod_gamma::mult1",
+					"varname" : "tune_gamma_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-159",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult2 @bindto mod_gamma::mult2",
+					"varname" : "tune_gamma_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-160",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult3 @bindto mod_gamma::mult3",
+					"varname" : "tune_gamma_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-161",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult4 @bindto mod_gamma::mult4",
+					"varname" : "tune_gamma_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-162",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult5 @bindto mod_gamma::mult5",
+					"varname" : "tune_gamma_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-163",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 6.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult6 @bindto mod_gamma::mult6",
+					"varname" : "tune_gamma_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-164",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult7 @bindto mod_gamma::mult7",
+					"varname" : "tune_gamma_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-165",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 2060.0, 299.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_gamma_mult8 @bindto mod_gamma::mult8",
+					"varname" : "tune_gamma_mult8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-166",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3400.0, 2090.0, 308.0, 22.0 ],
+					"restore" : [ 258.078748876156965 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_global @bindto helper_delta::globalfreq",
+					"varname" : "tune_delta_global"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-167",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3650.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro1 @bindto micro_delta_1",
+					"varname" : "tune_delta_micro1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-168",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 3900.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 499.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro2 @bindto micro_delta_2",
+					"varname" : "tune_delta_micro2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-169",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4150.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro3 @bindto micro_delta_3",
+					"varname" : "tune_delta_micro3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-170",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4400.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro4 @bindto micro_delta_4",
+					"varname" : "tune_delta_micro4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-171",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4650.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro5 @bindto micro_delta_5",
+					"varname" : "tune_delta_micro5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-172",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 4900.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro6 @bindto micro_delta_6",
+					"varname" : "tune_delta_micro6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-173",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5150.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro7 @bindto micro_delta_7",
+					"varname" : "tune_delta_micro7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-174",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5400.0, 2090.0, 261.0, 22.0 ],
+					"restore" : [ 500.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_micro8 @bindto micro_delta_8",
+					"varname" : "tune_delta_micro8"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-175",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5650.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 2.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult1 @bindto mod_delta::mult1",
+					"varname" : "tune_delta_mult1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-176",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 5900.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 3.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult2 @bindto mod_delta::mult2",
+					"varname" : "tune_delta_mult2"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-177",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6150.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 5.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult3 @bindto mod_delta::mult3",
+					"varname" : "tune_delta_mult3"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-178",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6400.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 7.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult4 @bindto mod_delta::mult4",
+					"varname" : "tune_delta_mult4"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-179",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6650.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 9.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult5 @bindto mod_delta::mult5",
+					"varname" : "tune_delta_mult5"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-180",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 6900.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 10.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult6 @bindto mod_delta::mult6",
+					"varname" : "tune_delta_mult6"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-181",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7150.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 12.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult7 @bindto mod_delta::mult7",
+					"varname" : "tune_delta_mult7"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-tun-182",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "" ],
+					"patching_rect" : [ 7400.0, 2090.0, 272.0, 22.0 ],
+					"restore" : [ 13.0 ],
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 0,
+						"parameter_mappable" : 0
+					}
+,
+					"text" : "pattr tune_delta_mult8 @bindto mod_delta::mult8",
+					"varname" : "tune_delta_mult8"
 				}
 
 			}
@@ -26202,6 +29550,370 @@
 				}
 
 			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-11", 0 ],
+					"source" : [ "obj-tun-10", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-13", 0 ],
+					"source" : [ "obj-tun-10", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-15", 0 ],
+					"source" : [ "obj-tun-10", 2 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-17", 0 ],
+					"source" : [ "obj-tun-10", 3 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-19", 0 ],
+					"source" : [ "obj-tun-10", 4 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-21", 0 ],
+					"source" : [ "obj-tun-10", 5 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-23", 0 ],
+					"source" : [ "obj-tun-10", 6 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-25", 0 ],
+					"source" : [ "obj-tun-10", 7 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-31", 0 ],
+					"source" : [ "obj-tun-10", 8 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-32", 0 ],
+					"source" : [ "obj-tun-10", 9 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-37", 0 ],
+					"source" : [ "obj-tun-10", 10 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-45", 0 ],
+					"source" : [ "obj-tun-10", 11 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-12", 0 ],
+					"source" : [ "obj-tun-11", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-12", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-14", 0 ],
+					"source" : [ "obj-tun-13", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-14", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-16", 0 ],
+					"source" : [ "obj-tun-15", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-16", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-18", 0 ],
+					"source" : [ "obj-tun-17", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-18", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-20", 0 ],
+					"source" : [ "obj-tun-19", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-20", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-22", 0 ],
+					"source" : [ "obj-tun-21", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-22", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-24", 0 ],
+					"source" : [ "obj-tun-23", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-24", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-26", 0 ],
+					"source" : [ "obj-tun-25", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-26", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-29", 0 ],
+					"source" : [ "obj-tun-27", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-30", 0 ],
+					"source" : [ "obj-tun-28", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-29", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-10", 0 ],
+					"source" : [ "obj-tun-3", 2 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-4", 0 ],
+					"source" : [ "obj-tun-3", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-6", 0 ],
+					"source" : [ "obj-tun-3", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-30", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-33", 0 ],
+					"source" : [ "obj-tun-31", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-34", 0 ],
+					"source" : [ "obj-tun-32", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-33", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-34", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-36", 0 ],
+					"source" : [ "obj-tun-35", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-36", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-38", 0 ],
+					"source" : [ "obj-tun-37", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-38", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-41", 0 ],
+					"source" : [ "obj-tun-39", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-5", 0 ],
+					"source" : [ "obj-tun-4", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-39", 0 ],
+					"source" : [ "obj-tun-40", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-41", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 1 ],
+					"source" : [ "obj-tun-5", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 2 ],
+					"source" : [ "obj-tun-6", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-8", 0 ],
+					"source" : [ "obj-tun-7", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-9", 0 ],
+					"source" : [ "obj-tun-8", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-tun-3", 0 ],
+					"source" : [ "obj-tun-9", 0 ]
+				}
+
+			}
  ],
 		"parameters" : 		{
 			"obj-100" : [ "2[29]", "2", 0 ],
@@ -28192,7 +31904,7 @@
 				"implicit" : 1
 			}
 , 			{
-				"name" : "cues.js",
+				"name" : "bank.js",
 				"bootpath" : "~/Claude Drive/MaxMsp/LivingStringProject/code",
 				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
@@ -28343,6 +32055,13 @@
 				"bootpath" : "~/Claude Drive/MaxMsp/LivingStringProject/code",
 				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "tunings.json",
+				"bootpath" : "~/Claude Drive/MaxMsp/LivingStringProject/data",
+				"patcherrelativepath" : "../data",
+				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{

@@ -202,6 +202,12 @@ see `docs/adr/` for the reasoning behind any hard-to-reverse ones.
   tied to a snapshot. **Lock** disables storing and deleting during a
   show. See [ADR 0015](../docs/adr/0015-cues-in-pattrstorage.md).
   Settled 2026-12-04.
+- **Tuning bank** — 8 global slots, like the cue bank, that store only
+  tuning: global tuning, microtuning and harmonic multipliers for all
+  eight voices. Recall jumps by default. Lets a snapshot capture
+  everything while a tuning can still be stored and recalled on its own.
+  Not on the Push. See [ADR 0016](../docs/adr/0016-tuning-bank.md).
+  Settled 2026-12-04.
 - **Voice gain** — a voice's overall level, after its partial
   amplitudes; Push rotary 2 sets it for the selected voice. Part of a
   cue. _Avoid_: master gain (sounds like the whole instrument, which is

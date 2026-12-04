@@ -84,7 +84,7 @@
 					}
 ,
 					"shownumber" : 0,
-					"varname" : "live.dial[10]"
+					"varname" : "globalfreq"
 				}
 
 			}
