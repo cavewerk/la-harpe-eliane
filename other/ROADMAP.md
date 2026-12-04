@@ -1,6 +1,6 @@
 # Roadmap
 
-_Last updated: 2026-09-25 (second fader controller: banks 3 and 4, ADR 0013). Originally written 2026-09-10, from a grilling session naming this roadmap's
+_Last updated: 2026-11-24 (show prep for Rocket Science Room, 2026-12-11). Originally written 2026-09-10, from a grilling session naming this roadmap's
 destination. See [CONTEXT.md](CONTEXT.md) and [ARCHITECTURE.md](ARCHITECTURE.md)
 for current-state definitions and architecture — this file is where
 they're headed._
@@ -9,8 +9,12 @@ they're headed._
 
 Two horizons, both driven by the project's author:
 
-- **Short-term** — by ~2026-09-24 (2 weeks out).
-- **Long-term** — early December 2026.
+- **Show prep** — the show at Rocket Science Room on **2026-12-11**
+  (see Show prep, below). Added 2026-11-24.
+- **Long-term** — after the show.
+
+The original short-term horizon (by ~2026-09-24) and the performance-prep
+list (due 2026-11-05) are kept below as a record.
 
 Anything without a horizon tag below is deliberately parked or
 unscheduled, not forgotten.
@@ -38,7 +42,7 @@ reached 2026-09-22 ([ADR 0012](../docs/adr/0012-fader-banks-to-eight-targets.md)
 what remains is the feature list, and keeping that parity as things
 change.
 
-## Short-term horizon — by ~2026-09-24
+## Short-term horizon — by ~2026-09-24 (closed)
 
 Reordered 2026-09-10 per the project's author.
 
@@ -146,7 +150,35 @@ Reordered 2026-09-10 per the project's author.
 - ~~Decide encoder 11's job~~ — settled 2026-10-22: it's the mic
   output gain (see Performance prep, below).
 
-## Performance prep — added 2026-10-22
+## Show prep — Rocket Science Room, 2026-12-11
+
+Added 2026-11-24. Solo show, with an all-day tech rehearsal on the day
+(load-in possibly on 2026-12-10). Most of the work for it isn't patch
+work: backup strings, string gauges, magnet boards, rubber, ring cables,
+the driver board v2.0, composing, rehearsing, transport and booking
+cameras all live only in the Notion Gantt (see [TASKS.md](TASKS.md)).
+The patch items are:
+
+1. `[ ]` **Tuner module** — medium priority, by 2026-12-08.
+   ([Notion](https://app.notion.com/p/3551a7ca19238098a4e6e9c37ce8f4e2))
+2. `[ ]` **Release versioning to an external drive** — freeze the show
+   version of the patch and copy it off the laptop before load-in, by
+   2026-12-09. ([Notion](https://app.notion.com/p/4011a7ca1923811bb55fd9d02e04f0c8))
+3. `[ ]` **Document the Push mappings** — one page listing every Push
+   control. They're currently spread across this file and
+   [CONTEXT.md](CONTEXT.md). By 2026-12-04.
+   ([Notion](https://app.notion.com/p/4011a7ca19238118b543c0d46317fe9b))
+4. `[ ]` **Tune the mic chain in the room** — the high-pass, mono and
+   limiter settings (Performance prep items 10–12) were set up without
+   the venue. Check them at the tech rehearsal.
+
+On hold for the show: higher amplitude bar resolution (Performance prep
+item 9).
+
+## Performance prep — added 2026-10-22 (closed)
+
+The performance this list was for has happened. Everything here is done
+except item 9, which is on hold.
 
 Patch items from the project's author on 2026-10-22, alongside build,
 backup and documentation tasks that live only in Notion (see
@@ -213,6 +245,7 @@ It isn't recorded in an ADR yet.
 9. `[ ]` **Higher amplitude bar resolution** — the same for the
    partial-amplitude bars, covering `faderamp.js`, `encoderamp.js`
    (currently 0.01 per tick) and the MCModule multisliders. Big job.
+   **On hold** as of 2026-11-24; not needed for the 2026-12-11 show.
    ([Notion](https://app.notion.com/p/4011a7ca1923815bb5b3c5384c15c611))
 
 **Mic output chain** (outputs 1 and 2)
@@ -223,13 +256,13 @@ fader, so a fader above 0 dB can push past its ceiling. Encoder 11 tops
 out at +1 dB. Presentation controls next to the fader: **Mono Hz** dial
 (crossover, 40–300 Hz, default 120) and a **mono lows** toggle
 (default on), crossfaded over 20 ms. Built 2026-10-23; the settings still
-need tuning with the mics in the room.
-10. `[~]` **High-pass filter** — `cross~ 40.` per side, high outlet
+need tuning with the mics in the room (Show prep item 4).
+10. `[x]` **High-pass filter** — `cross~ 40.` per side, high outlet
     (3rd order, 18 dB/oct). ([Notion](https://app.notion.com/p/4011a7ca192381a38596d24b1fd4b3fb))
-11. `[~]` **Mono the sub** — `cross~` per side at the Mono Hz
+11. `[x]` **Mono the sub** — `cross~` per side at the Mono Hz
     frequency. With mono on, each side's lows crossfade to the L+R
     average; with it off, they stay stereo. ([Notion](https://app.notion.com/p/4011a7ca19238171b235f597e6672c6f))
-12. `[~]` **Feedback limiter** — `omx.peaklim~` last, at its default
+12. `[x]` **Feedback limiter** — `omx.peaklim~` last, at its default
     settings. A limiter caps feedback peaks but won't stop a feedback
     loop, so mic placement and the high-pass still matter. ([Notion](https://app.notion.com/p/4011a7ca1923810cb17fe6f937d770a9))
 
@@ -277,7 +310,7 @@ need tuning with the mics in the room.
     presentation. Defaults are unchanged (5–1000 ms fast, 1–30 s slow, for
     both). Built 2026-10-24, hardware-tested 2026-10-28.
 
-## Long-term horizon — early December 2026
+## Long-term horizon — after the show
 
 1. `[~]` **Full patcher hygiene pass** — comments and `patcherargs`
    adoption across MCModule (currently ~2 comment objects in a 77KB
@@ -465,8 +498,8 @@ need tuning with the mics in the room.
   and both fader banks all reach all eight voices. Next pressure is the
   patcher hygiene pass (long-term item 1).
 
-- `[~]` **Second fader controller — fader banks 3 and 4.** Built
-  2026-09-25 and **not yet hardware-tested**. The `EM-16C CC` controller
+- `[x]` **Second fader controller — fader banks 3 and 4.** Built
+  2026-09-25, hardware-tested and working (confirmed 2026-11-24). The `EM-16C CC` controller
   sends 16 faders on CC 102-117, channel 2, split into bank 3 (102-109,
   default alto) and bank 4 (110-117, default soprano). Each bank has its
   own dropdown and feeds the existing eight shared `s <voice>_amp`. Input
